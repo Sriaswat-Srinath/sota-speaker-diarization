@@ -1,0 +1,9 @@
+torch~=2.8.0
+torchaudio~=2.8.0
+torchvision
+torchcodec
+pyannote.audio==3.1.1
+whisperx @ git+https://github.com/m-bain/whisperx.git
+matplotlib
+pandas
+python-dotenv

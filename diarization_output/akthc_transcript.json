@@ -1,0 +1,4448 @@
+{
+    "segments": [
+        {
+            "start": 0.342,
+            "end": 2.303,
+            "text": " The wait is almost over.",
+            "words": [
+                {
+                    "word": "The",
+                    "start": 0.342,
+                    "end": 0.442,
+                    "score": 0.948,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "wait",
+                    "start": 0.502,
+                    "end": 0.843,
+                    "score": 0.613,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "is",
+                    "start": 1.083,
+                    "end": 1.183,
+                    "score": 0.826,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "almost",
+                    "start": 1.443,
+                    "end": 1.903,
+                    "score": 0.791,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over.",
+                    "start": 2.063,
+                    "end": 2.303,
+                    "score": 0.759,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.06315062141072923,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 2.364,
+            "end": 8.688,
+            "text": "The first televised face-off between Hillary Clinton and Donald Trump will get underway in less than four hours from now.",
+            "words": [
+                {
+                    "word": "The",
+                    "start": 2.364,
+                    "end": 2.444,
+                    "score": 0.955,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "first",
+                    "start": 2.504,
+                    "end": 2.864,
+                    "score": 0.757,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "televised",
+                    "start": 2.884,
+                    "end": 3.744,
+                    "score": 0.713,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "face-off",
+                    "start": 3.905,
+                    "end": 4.505,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "between",
+                    "start": 4.545,
+                    "end": 4.865,
+                    "score": 0.941,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Hillary",
+                    "start": 4.905,
+                    "end": 5.225,
+                    "score": 0.874,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Clinton",
+                    "start": 5.265,
+                    "end": 5.546,
+                    "score": 0.823,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 5.566,
+                    "end": 5.646,
+                    "score": 0.903,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Donald",
+                    "start": 5.686,
+                    "end": 5.966,
+                    "score": 0.8,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Trump",
+                    "start": 6.006,
+                    "end": 6.266,
+                    "score": 0.904,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "will",
+                    "start": 6.306,
+                    "end": 6.526,
+                    "score": 0.564,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "get",
+                    "start": 6.546,
+                    "end": 6.726,
+                    "score": 0.791,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "underway",
+                    "start": 6.787,
+                    "end": 7.167,
+                    "score": 0.939,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "in",
+                    "start": 7.207,
+                    "end": 7.267,
+                    "score": 0.955,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "less",
+                    "start": 7.327,
+                    "end": 7.527,
+                    "score": 0.884,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "than",
+                    "start": 7.567,
+                    "end": 7.687,
+                    "score": 0.886,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "four",
+                    "start": 7.747,
+                    "end": 7.927,
+                    "score": 0.94,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "hours",
+                    "start": 7.967,
+                    "end": 8.227,
+                    "score": 0.877,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "from",
+                    "start": 8.268,
+                    "end": 8.408,
+                    "score": 0.779,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "now.",
+                    "start": 8.448,
+                    "end": 8.688,
+                    "score": 0.939,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.06315062141072923,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 8.788,
+            "end": 16.293,
+            "text": "It's expected to be the most watched presidential debate in history and could even rival ratings seen during the Super Bowl.",
+            "words": [
+                {
+                    "word": "It's",
+                    "start": 8.788,
+                    "end": 8.948,
+                    "score": 0.773,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "expected",
+                    "start": 9.468,
+                    "end": 10.029,
+                    "score": 0.826,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 10.069,
+                    "end": 10.129,
+                    "score": 0.99,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 10.169,
+                    "end": 10.309,
+                    "score": 0.846,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 10.349,
+                    "end": 10.429,
+                    "score": 0.829,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "most",
+                    "start": 10.569,
+                    "end": 10.949,
+                    "score": 0.746,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "watched",
+                    "start": 11.109,
+                    "end": 11.53,
+                    "score": 0.86,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "presidential",
+                    "start": 11.67,
+                    "end": 12.27,
+                    "score": 0.913,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "debate",
+                    "start": 12.33,
+                    "end": 12.71,
+                    "score": 0.896,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "in",
+                    "start": 12.831,
+                    "end": 12.931,
+                    "score": 0.914,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "history",
+                    "start": 12.971,
+                    "end": 13.351,
+                    "score": 0.862,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 13.411,
+                    "end": 13.491,
+                    "score": 0.955,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "could",
+                    "start": 13.551,
+                    "end": 13.771,
+                    "score": 0.823,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "even",
+                    "start": 13.831,
+                    "end": 14.031,
+                    "score": 0.852,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "rival",
+                    "start": 14.131,
+                    "end": 14.492,
+                    "score": 0.919,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "ratings",
+                    "start": 14.532,
+                    "end": 14.952,
+                    "score": 0.76,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "seen",
+                    "start": 15.072,
+                    "end": 15.252,
+                    "score": 0.982,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "during",
+                    "start": 15.272,
+                    "end": 15.512,
+                    "score": 0.838,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 15.532,
+                    "end": 15.632,
+                    "score": 0.709,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Super",
+                    "start": 15.693,
+                    "end": 16.033,
+                    "score": 0.944,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Bowl.",
+                    "start": 16.073,
+                    "end": 16.293,
+                    "score": 0.558,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.06315062141072923,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 16.713,
+            "end": 17.714,
+            "text": "Yoon-jin reports.",
+            "words": [
+                {
+                    "word": "Yoon-jin",
+                    "start": 16.713,
+                    "end": 17.174,
+                    "score": 0.697,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "reports.",
+                    "start": 17.274,
+                    "end": 17.714,
+                    "score": 0.869,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.06315062141072923,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 20.055,
+            "end": 23.178,
+            "text": "Their first historic face-off is almost here.",
+            "words": [
+                {
+                    "word": "Their",
+                    "start": 20.055,
+                    "end": 20.836,
+                    "score": 0.755,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "first",
+                    "start": 20.876,
+                    "end": 21.136,
+                    "score": 0.869,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "historic",
+                    "start": 21.196,
+                    "end": 21.677,
+                    "score": 0.82,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "face-off",
+                    "start": 21.717,
+                    "end": 22.197,
+                    "score": 0.722,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "is",
+                    "start": 22.257,
+                    "end": 22.357,
+                    "score": 0.719,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "almost",
+                    "start": 22.497,
+                    "end": 22.877,
+                    "score": 0.767,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "here.",
+                    "start": 22.937,
+                    "end": 23.178,
+                    "score": 0.833,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.06315062141072923,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 24.057,
+            "end": 34.007,
+            "text": " Democratic presidential candidate Hillary Clinton and her Republican rival Donald Trump are gearing up for their first debate on Monday night in one of this century's most anticipated TV events.",
+            "words": [
+                {
+                    "word": "Democratic",
+                    "start": 24.057,
+                    "end": 24.497,
+                    "score": 0.922,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "presidential",
+                    "start": 24.538,
+                    "end": 25.018,
+                    "score": 0.873,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "candidate",
+                    "start": 25.058,
+                    "end": 25.518,
+                    "score": 0.82,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Hillary",
+                    "start": 25.559,
+                    "end": 25.879,
+                    "score": 0.815,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Clinton",
+                    "start": 25.899,
+                    "end": 26.379,
+                    "score": 0.935,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 26.499,
+                    "end": 26.579,
+                    "score": 0.98,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "her",
+                    "start": 26.599,
+                    "end": 26.68,
+                    "score": 0.174,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Republican",
+                    "start": 26.72,
+                    "end": 27.22,
+                    "score": 0.899,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "rival",
+                    "start": 27.26,
+                    "end": 27.58,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Donald",
+                    "start": 27.6,
+                    "end": 27.961,
+                    "score": 0.922,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Trump",
+                    "start": 28.021,
+                    "end": 28.381,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "are",
+                    "start": 28.521,
+                    "end": 28.621,
+                    "score": 0.794,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "gearing",
+                    "start": 28.641,
+                    "end": 28.962,
+                    "score": 0.756,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "up",
+                    "start": 28.982,
+                    "end": 29.062,
+                    "score": 0.258,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "for",
+                    "start": 29.082,
+                    "end": 29.182,
+                    "score": 0.854,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "their",
+                    "start": 29.202,
+                    "end": 29.342,
+                    "score": 0.895,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "first",
+                    "start": 29.382,
+                    "end": 29.622,
+                    "score": 0.817,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "debate",
+                    "start": 29.662,
+                    "end": 30.003,
+                    "score": 0.889,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "on",
+                    "start": 30.103,
+                    "end": 30.183,
+                    "score": 0.82,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Monday",
+                    "start": 30.263,
+                    "end": 30.603,
+                    "score": 0.898,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "night",
+                    "start": 30.723,
+                    "end": 31.004,
+                    "score": 0.743,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "in",
+                    "start": 31.144,
+                    "end": 31.224,
+                    "score": 0.642,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "one",
+                    "start": 31.284,
+                    "end": 31.364,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 31.404,
+                    "end": 31.444,
+                    "score": 1.0,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "this",
+                    "start": 31.484,
+                    "end": 31.584,
+                    "score": 0.672,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "century's",
+                    "start": 31.624,
+                    "end": 32.005,
+                    "score": 0.633,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "most",
+                    "start": 32.105,
+                    "end": 32.325,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "anticipated",
+                    "start": 32.445,
+                    "end": 33.186,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "TV",
+                    "start": 33.266,
+                    "end": 33.566,
+                    "score": 0.694,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "events.",
+                    "start": 33.646,
+                    "end": 34.007,
+                    "score": 0.91,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.06191048354786985,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 34.87,
+            "end": 41.713,
+            "text": " Moderated by NBC News anchor Lester Holt, it's a 90-minute session starting at 9 p.m. at New York's Hofstra University.",
+            "words": [
+                {
+                    "word": "Moderated",
+                    "start": 34.87,
+                    "end": 35.51,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "by",
+                    "start": 35.59,
+                    "end": 35.71,
+                    "score": 0.65,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "NBC",
+                    "start": 35.73,
+                    "end": 36.231,
+                    "score": 0.754,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "News",
+                    "start": 36.251,
+                    "end": 36.471,
+                    "score": 0.968,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "anchor",
+                    "start": 36.531,
+                    "end": 36.771,
+                    "score": 0.847,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Lester",
+                    "start": 36.831,
+                    "end": 37.191,
+                    "score": 0.67,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Holt,",
+                    "start": 37.231,
+                    "end": 37.551,
+                    "score": 0.814,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "it's",
+                    "start": 37.711,
+                    "end": 37.851,
+                    "score": 0.756,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "a",
+                    "start": 37.892,
+                    "end": 37.932,
+                    "score": 0.498,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "90-minute",
+                    "start": 37.952,
+                    "end": 38.532,
+                    "score": 0.778,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "session",
+                    "start": 38.572,
+                    "end": 39.012,
+                    "score": 0.827,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "starting",
+                    "start": 39.052,
+                    "end": 39.352,
+                    "score": 0.922,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "at",
+                    "start": 39.392,
+                    "end": 39.472,
+                    "score": 0.51,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "9"
+                },
+                {
+                    "word": "p.m.",
+                    "start": 39.772,
+                    "end": 40.093,
+                    "score": 0.914,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "at",
+                    "start": 40.153,
+                    "end": 40.213,
+                    "score": 0.964,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "New",
+                    "start": 40.273,
+                    "end": 40.353,
+                    "score": 0.958,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "York's",
+                    "start": 40.373,
+                    "end": 40.593,
+                    "score": 0.884,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Hofstra",
+                    "start": 40.633,
+                    "end": 41.113,
+                    "score": 0.817,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "University.",
+                    "start": 41.133,
+                    "end": 41.713,
+                    "score": 0.849,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.02991985459538067,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 42.514,
+            "end": 48.237,
+            "text": "Clinton and Trump are expected to cover topics including foreign policy and national security issues.",
+            "words": [
+                {
+                    "word": "Clinton",
+                    "start": 42.514,
+                    "end": 42.974,
+                    "score": 0.85,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 43.014,
+                    "end": 43.114,
+                    "score": 0.681,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Trump",
+                    "start": 43.174,
+                    "end": 43.494,
+                    "score": 0.984,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "are",
+                    "start": 43.594,
+                    "end": 43.674,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "expected",
+                    "start": 43.734,
+                    "end": 44.235,
+                    "score": 0.878,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "to",
+                    "start": 44.275,
+                    "end": 44.375,
+                    "score": 0.826,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "cover",
+                    "start": 44.455,
+                    "end": 44.695,
+                    "score": 0.87,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "topics",
+                    "start": 44.735,
+                    "end": 45.275,
+                    "score": 0.809,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "including",
+                    "start": 45.355,
+                    "end": 45.715,
+                    "score": 0.879,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "foreign",
+                    "start": 45.755,
+                    "end": 46.036,
+                    "score": 0.781,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "policy",
+                    "start": 46.056,
+                    "end": 46.516,
+                    "score": 0.876,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 46.596,
+                    "end": 46.676,
+                    "score": 0.98,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "national",
+                    "start": 46.736,
+                    "end": 47.116,
+                    "score": 0.838,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "security",
+                    "start": 47.156,
+                    "end": 47.716,
+                    "score": 0.814,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "issues.",
+                    "start": 47.816,
+                    "end": 48.237,
+                    "score": 0.786,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.02991985459538067,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 48.957,
+            "end": 54.26,
+            "text": "Clinton has three decades of experience in politics and a long history of high-profile debates.",
+            "words": [
+                {
+                    "word": "Clinton",
+                    "start": 48.957,
+                    "end": 49.317,
+                    "score": 0.829,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "has",
+                    "start": 49.337,
+                    "end": 49.477,
+                    "score": 0.826,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "three",
+                    "start": 49.557,
+                    "end": 49.777,
+                    "score": 0.844,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "decades",
+                    "start": 49.857,
+                    "end": 50.298,
+                    "score": 0.841,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 50.338,
+                    "end": 50.398,
+                    "score": 0.75,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "experience",
+                    "start": 50.458,
+                    "end": 51.118,
+                    "score": 0.891,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "in",
+                    "start": 51.178,
+                    "end": 51.258,
+                    "score": 0.962,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "politics",
+                    "start": 51.318,
+                    "end": 51.878,
+                    "score": 0.807,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 52.058,
+                    "end": 52.159,
+                    "score": 0.571,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "a",
+                    "start": 52.199,
+                    "end": 52.219,
+                    "score": 0.989,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "long",
+                    "start": 52.279,
+                    "end": 52.519,
+                    "score": 0.811,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "history",
+                    "start": 52.559,
+                    "end": 52.959,
+                    "score": 0.788,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 52.999,
+                    "end": 53.079,
+                    "score": 0.674,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "high-profile",
+                    "start": 53.139,
+                    "end": 53.799,
+                    "score": 0.863,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "debates.",
+                    "start": 53.839,
+                    "end": 54.26,
+                    "score": 0.887,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.02991985459538067,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 55.1,
+            "end": 58.862,
+            "text": "Last Wednesday, she put a pause on campaigning to prepare for the debate.",
+            "words": [
+                {
+                    "word": "Last",
+                    "start": 55.1,
+                    "end": 55.3,
+                    "score": 0.918,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Wednesday,",
+                    "start": 55.36,
+                    "end": 55.76,
+                    "score": 0.724,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "she",
+                    "start": 55.8,
+                    "end": 55.92,
+                    "score": 0.846,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "put",
+                    "start": 55.96,
+                    "end": 56.1,
+                    "score": 0.889,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "a",
+                    "start": 56.14,
+                    "end": 56.2,
+                    "score": 0.637,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "pause",
+                    "start": 56.281,
+                    "end": 56.601,
+                    "score": 0.802,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "on",
+                    "start": 56.681,
+                    "end": 56.781,
+                    "score": 0.838,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "campaigning",
+                    "start": 56.841,
+                    "end": 57.501,
+                    "score": 0.883,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "to",
+                    "start": 57.561,
+                    "end": 57.661,
+                    "score": 0.812,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "prepare",
+                    "start": 57.721,
+                    "end": 58.161,
+                    "score": 0.811,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "for",
+                    "start": 58.201,
+                    "end": 58.302,
+                    "score": 0.987,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 58.342,
+                    "end": 58.422,
+                    "score": 0.836,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "debate.",
+                    "start": 58.462,
+                    "end": 58.862,
+                    "score": 0.897,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.02991985459538067,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 59.845,
+            "end": 66.591,
+            "text": " And Donald Trump, who vanquished nearly a dozen opponents in the Republican debates, has also been getting ready while on the campaign trail.",
+            "words": [
+                {
+                    "word": "And",
+                    "start": 59.845,
+                    "end": 59.945,
+                    "score": 0.928,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Donald",
+                    "start": 59.965,
+                    "end": 60.305,
+                    "score": 0.889,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Trump,",
+                    "start": 60.325,
+                    "end": 60.606,
+                    "score": 0.83,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "who",
+                    "start": 60.726,
+                    "end": 60.866,
+                    "score": 0.84,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "vanquished",
+                    "start": 60.926,
+                    "end": 61.466,
+                    "score": 0.764,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "nearly",
+                    "start": 61.527,
+                    "end": 61.827,
+                    "score": 0.839,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "a",
+                    "start": 61.907,
+                    "end": 61.947,
+                    "score": 0.515,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "dozen",
+                    "start": 62.007,
+                    "end": 62.287,
+                    "score": 0.774,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "opponents",
+                    "start": 62.327,
+                    "end": 62.788,
+                    "score": 0.873,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "in",
+                    "start": 62.808,
+                    "end": 62.868,
+                    "score": 0.744,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 62.888,
+                    "end": 62.948,
+                    "score": 0.997,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Republican",
+                    "start": 62.988,
+                    "end": 63.448,
+                    "score": 0.864,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "debates,",
+                    "start": 63.488,
+                    "end": 63.909,
+                    "score": 0.816,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "has",
+                    "start": 64.169,
+                    "end": 64.289,
+                    "score": 0.885,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "also",
+                    "start": 64.349,
+                    "end": 64.569,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "been",
+                    "start": 64.589,
+                    "end": 64.729,
+                    "score": 0.881,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "getting",
+                    "start": 64.749,
+                    "end": 64.99,
+                    "score": 0.88,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "ready",
+                    "start": 65.05,
+                    "end": 65.31,
+                    "score": 0.974,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "while",
+                    "start": 65.39,
+                    "end": 65.57,
+                    "score": 0.912,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "on",
+                    "start": 65.63,
+                    "end": 65.67,
+                    "score": 0.994,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 65.71,
+                    "end": 65.77,
+                    "score": 0.999,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "campaign",
+                    "start": 65.81,
+                    "end": 66.211,
+                    "score": 0.936,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "trail.",
+                    "start": 66.271,
+                    "end": 66.591,
+                    "score": 0.682,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.0609713446141945,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 67.372,
+            "end": 77.561,
+            "text": "It's reported that he's been studying Clinton's past debates to find flaws in her stances on national issues, with the help of Steve Benin, the CEO of the Trump campaign and others on his team.",
+            "words": [
+                {
+                    "word": "It's",
+                    "start": 67.372,
+                    "end": 67.492,
+                    "score": 0.856,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "reported",
+                    "start": 67.532,
+                    "end": 67.892,
+                    "score": 0.915,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "that",
+                    "start": 67.932,
+                    "end": 68.032,
+                    "score": 0.88,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "he's",
+                    "start": 68.052,
+                    "end": 68.212,
+                    "score": 0.537,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "been",
+                    "start": 68.232,
+                    "end": 68.393,
+                    "score": 0.709,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "studying",
+                    "start": 68.473,
+                    "end": 68.913,
+                    "score": 0.75,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Clinton's",
+                    "start": 68.973,
+                    "end": 69.353,
+                    "score": 0.776,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "past",
+                    "start": 69.393,
+                    "end": 69.654,
+                    "score": 0.876,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "debates",
+                    "start": 69.674,
+                    "end": 70.094,
+                    "score": 0.877,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "to",
+                    "start": 70.194,
+                    "end": 70.294,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "find",
+                    "start": 70.354,
+                    "end": 70.554,
+                    "score": 0.772,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "flaws",
+                    "start": 70.634,
+                    "end": 70.955,
+                    "score": 0.685,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "in",
+                    "start": 70.995,
+                    "end": 71.055,
+                    "score": 0.996,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "her",
+                    "start": 71.075,
+                    "end": 71.195,
+                    "score": 0.678,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "stances",
+                    "start": 71.235,
+                    "end": 71.735,
+                    "score": 0.851,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "on",
+                    "start": 71.816,
+                    "end": 71.896,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "national",
+                    "start": 71.936,
+                    "end": 72.276,
+                    "score": 0.906,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "issues,",
+                    "start": 72.376,
+                    "end": 72.736,
+                    "score": 0.774,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "with",
+                    "start": 73.097,
+                    "end": 73.197,
+                    "score": 1.0,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 73.217,
+                    "end": 73.297,
+                    "score": 0.84,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "help",
+                    "start": 73.337,
+                    "end": 73.477,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 73.517,
+                    "end": 73.577,
+                    "score": 0.75,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Steve",
+                    "start": 73.637,
+                    "end": 73.937,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Benin,",
+                    "start": 73.977,
+                    "end": 74.358,
+                    "score": 0.775,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 74.518,
+                    "end": 74.638,
+                    "score": 0.737,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "CEO",
+                    "start": 74.698,
+                    "end": 75.339,
+                    "score": 0.812,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 75.399,
+                    "end": 75.479,
+                    "score": 0.954,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 75.519,
+                    "end": 75.599,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Trump",
+                    "start": 75.639,
+                    "end": 75.859,
+                    "score": 0.881,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "campaign",
+                    "start": 75.899,
+                    "end": 76.4,
+                    "score": 0.794,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 76.48,
+                    "end": 76.58,
+                    "score": 0.856,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "others",
+                    "start": 76.72,
+                    "end": 76.98,
+                    "score": 0.825,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "on",
+                    "start": 77.04,
+                    "end": 77.12,
+                    "score": 0.676,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "his",
+                    "start": 77.16,
+                    "end": 77.26,
+                    "score": 0.801,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "team.",
+                    "start": 77.34,
+                    "end": 77.561,
+                    "score": 0.982,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.0609713446141945,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 78.63,
+            "end": 82.954,
+            "text": " Just six weeks ahead of Election Day, the polls show the two candidates neck and neck.",
+            "words": [
+                {
+                    "word": "Just",
+                    "start": 78.63,
+                    "end": 78.81,
+                    "score": 0.997,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "six",
+                    "start": 78.89,
+                    "end": 79.131,
+                    "score": 0.822,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "weeks",
+                    "start": 79.211,
+                    "end": 79.511,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "ahead",
+                    "start": 79.551,
+                    "end": 79.751,
+                    "score": 0.616,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 79.771,
+                    "end": 79.811,
+                    "score": 0.918,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Election",
+                    "start": 79.871,
+                    "end": 80.252,
+                    "score": 0.989,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Day,",
+                    "start": 80.292,
+                    "end": 80.532,
+                    "score": 0.798,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 80.672,
+                    "end": 80.772,
+                    "score": 0.708,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "polls",
+                    "start": 80.832,
+                    "end": 81.213,
+                    "score": 0.797,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "show",
+                    "start": 81.333,
+                    "end": 81.493,
+                    "score": 0.919,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 81.513,
+                    "end": 81.593,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "two",
+                    "start": 81.613,
+                    "end": 81.753,
+                    "score": 0.958,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "candidates",
+                    "start": 81.793,
+                    "end": 82.214,
+                    "score": 0.892,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "neck",
+                    "start": 82.274,
+                    "end": 82.434,
+                    "score": 0.84,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 82.494,
+                    "end": 82.594,
+                    "score": 0.776,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "neck.",
+                    "start": 82.654,
+                    "end": 82.954,
+                    "score": 0.901,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.1004485350388747,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 83.695,
+            "end": 92.084,
+            "text": "A poll released on Sunday by ABC News and The Washington Post showed voters are split, with 46 percent for Clinton and 44 percent for Trump.",
+            "words": [
+                {
+                    "word": "A",
+                    "start": 83.695,
+                    "end": 83.735,
+                    "score": 0.985,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "poll",
+                    "start": 83.775,
+                    "end": 83.975,
+                    "score": 0.66,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "released",
+                    "start": 84.015,
+                    "end": 84.296,
+                    "score": 0.834,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "on",
+                    "start": 84.336,
+                    "end": 84.416,
+                    "score": 0.866,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Sunday",
+                    "start": 84.476,
+                    "end": 84.896,
+                    "score": 0.82,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "by",
+                    "start": 84.956,
+                    "end": 85.057,
+                    "score": 0.79,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "ABC",
+                    "start": 85.137,
+                    "end": 85.457,
+                    "score": 0.744,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "News",
+                    "start": 85.497,
+                    "end": 85.697,
+                    "score": 0.741,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 85.757,
+                    "end": 85.837,
+                    "score": 0.371,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "The",
+                    "start": 85.857,
+                    "end": 85.917,
+                    "score": 0.99,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Washington",
+                    "start": 85.957,
+                    "end": 86.418,
+                    "score": 0.854,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Post",
+                    "start": 86.478,
+                    "end": 86.878,
+                    "score": 0.784,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "showed",
+                    "start": 86.998,
+                    "end": 87.239,
+                    "score": 0.851,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "voters",
+                    "start": 87.299,
+                    "end": 87.679,
+                    "score": 0.916,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "are",
+                    "start": 87.739,
+                    "end": 87.839,
+                    "score": 0.744,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "split,",
+                    "start": 87.899,
+                    "end": 88.28,
+                    "score": 0.837,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "with",
+                    "start": 88.68,
+                    "end": 89.061,
+                    "score": 0.674,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "46"
+                },
+                {
+                    "word": "percent",
+                    "start": 89.321,
+                    "end": 89.621,
+                    "score": 0.696,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "for",
+                    "start": 89.641,
+                    "end": 89.781,
+                    "score": 0.72,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Clinton",
+                    "start": 89.861,
+                    "end": 90.382,
+                    "score": 0.791,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "and",
+                    "start": 90.442,
+                    "end": 90.542,
+                    "score": 0.845,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "44"
+                },
+                {
+                    "word": "percent",
+                    "start": 91.163,
+                    "end": 91.463,
+                    "score": 0.809,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "for",
+                    "start": 91.483,
+                    "end": 91.643,
+                    "score": 0.747,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Trump.",
+                    "start": 91.743,
+                    "end": 92.084,
+                    "score": 0.84,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.1004485350388747,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 92.404,
+            "end": 95.707,
+            "text": "Well within the poll's four-and-a-half percentage point margin of error.",
+            "words": [
+                {
+                    "word": "Well",
+                    "start": 92.404,
+                    "end": 92.584,
+                    "score": 0.868,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "within",
+                    "start": 92.624,
+                    "end": 93.045,
+                    "score": 0.822,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 93.145,
+                    "end": 93.225,
+                    "score": 0.874,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "poll's",
+                    "start": 93.265,
+                    "end": 93.505,
+                    "score": 0.671,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "four-and-a-half",
+                    "start": 93.545,
+                    "end": 94.046,
+                    "score": 0.688,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "percentage",
+                    "start": 94.086,
+                    "end": 94.466,
+                    "score": 0.827,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "point",
+                    "start": 94.566,
+                    "end": 94.906,
+                    "score": 0.728,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "margin",
+                    "start": 95.027,
+                    "end": 95.327,
+                    "score": 0.814,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 95.347,
+                    "end": 95.387,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "error.",
+                    "start": 95.507,
+                    "end": 95.707,
+                    "score": 0.876,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.1004485350388747,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 96.628,
+            "end": 103.835,
+            "text": " Described as Debate of the Century, Monday night's showdown is expected to draw more than 100 million viewers in the states alone.",
+            "words": [
+                {
+                    "word": "Described",
+                    "start": 96.628,
+                    "end": 97.349,
+                    "score": 0.751,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "as",
+                    "start": 97.369,
+                    "end": 97.409,
+                    "score": 0.002,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Debate",
+                    "start": 97.449,
+                    "end": 97.869,
+                    "score": 0.85,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 97.929,
+                    "end": 98.009,
+                    "score": 0.924,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 98.049,
+                    "end": 98.13,
+                    "score": 0.99,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Century,",
+                    "start": 98.19,
+                    "end": 98.71,
+                    "score": 0.783,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Monday",
+                    "start": 98.91,
+                    "end": 99.191,
+                    "score": 0.909,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "night's",
+                    "start": 99.251,
+                    "end": 99.471,
+                    "score": 0.717,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "showdown",
+                    "start": 99.511,
+                    "end": 100.031,
+                    "score": 0.878,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "is",
+                    "start": 100.151,
+                    "end": 100.231,
+                    "score": 0.603,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "expected",
+                    "start": 100.272,
+                    "end": 100.712,
+                    "score": 0.922,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "to",
+                    "start": 100.752,
+                    "end": 100.832,
+                    "score": 0.919,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "draw",
+                    "start": 100.872,
+                    "end": 101.112,
+                    "score": 0.88,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "more",
+                    "start": 101.152,
+                    "end": 101.272,
+                    "score": 0.75,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "than",
+                    "start": 101.312,
+                    "end": 101.433,
+                    "score": 0.874,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "100"
+                },
+                {
+                    "word": "million",
+                    "start": 101.933,
+                    "end": 102.253,
+                    "score": 0.902,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "viewers",
+                    "start": 102.273,
+                    "end": 102.614,
+                    "score": 0.51,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "in",
+                    "start": 102.674,
+                    "end": 102.754,
+                    "score": 0.418,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 102.774,
+                    "end": 102.854,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "states",
+                    "start": 102.914,
+                    "end": 103.254,
+                    "score": 0.816,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "alone.",
+                    "start": 103.414,
+                    "end": 103.835,
+                    "score": 0.803,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.05705296336155799,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 104.495,
+            "end": 111.362,
+            "text": "And with the rest of the world eyeing this crucial point in the U.S. election, it'll be streamed live online through platforms like YouTube.",
+            "words": [
+                {
+                    "word": "And",
+                    "start": 104.495,
+                    "end": 104.576,
+                    "score": 0.841,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "with",
+                    "start": 104.596,
+                    "end": 104.716,
+                    "score": 0.874,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 104.736,
+                    "end": 104.796,
+                    "score": 0.994,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "rest",
+                    "start": 104.836,
+                    "end": 104.996,
+                    "score": 0.755,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "of",
+                    "start": 105.036,
+                    "end": 105.096,
+                    "score": 0.767,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 105.116,
+                    "end": 105.196,
+                    "score": 0.838,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "world",
+                    "start": 105.236,
+                    "end": 105.436,
+                    "score": 0.81,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "eyeing",
+                    "start": 105.616,
+                    "end": 105.777,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "this",
+                    "start": 105.817,
+                    "end": 105.957,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "crucial",
+                    "start": 106.037,
+                    "end": 106.477,
+                    "score": 0.93,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "point",
+                    "start": 106.577,
+                    "end": 106.858,
+                    "score": 0.94,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "in",
+                    "start": 106.918,
+                    "end": 106.978,
+                    "score": 0.977,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "the",
+                    "start": 106.998,
+                    "end": 107.078,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "U.S.",
+                    "start": 107.178,
+                    "end": 107.398,
+                    "score": 0.676,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "election,",
+                    "start": 107.478,
+                    "end": 108.119,
+                    "score": 0.575,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "it'll",
+                    "start": 108.259,
+                    "end": 108.459,
+                    "score": 0.955,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "be",
+                    "start": 108.499,
+                    "end": 108.579,
+                    "score": 0.718,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "streamed",
+                    "start": 108.639,
+                    "end": 108.94,
+                    "score": 0.863,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "live",
+                    "start": 109.02,
+                    "end": 109.24,
+                    "score": 0.787,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "online",
+                    "start": 109.36,
+                    "end": 109.82,
+                    "score": 0.776,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "through",
+                    "start": 109.86,
+                    "end": 110.081,
+                    "score": 0.694,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "platforms",
+                    "start": 110.121,
+                    "end": 110.681,
+                    "score": 0.824,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "like",
+                    "start": 110.721,
+                    "end": 110.861,
+                    "score": 0.837,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "YouTube.",
+                    "start": 110.881,
+                    "end": 111.362,
+                    "score": 0.728,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.05705296336155799,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "start": 112.343,
+            "end": 113.444,
+            "text": "Lee Eun-shin, Arirang News.",
+            "words": [
+                {
+                    "word": "Lee",
+                    "start": 112.343,
+                    "end": 112.423,
+                    "score": 0.168,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Eun-shin,",
+                    "start": 112.443,
+                    "end": 112.763,
+                    "score": 0.496,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "Arirang",
+                    "start": 112.943,
+                    "end": 113.244,
+                    "score": 0.605,
+                    "speaker": "SPEAKER_01"
+                },
+                {
+                    "word": "News.",
+                    "start": 113.264,
+                    "end": 113.444,
+                    "score": 0.592,
+                    "speaker": "SPEAKER_01"
+                }
+            ],
+            "avg_logprob": -0.05705296336155799,
+            "speaker": "SPEAKER_01"
+        }
+    ],
+    "word_segments": [
+        {
+            "word": "The",
+            "start": 0.342,
+            "end": 0.442,
+            "score": 0.948,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "wait",
+            "start": 0.502,
+            "end": 0.843,
+            "score": 0.613,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "is",
+            "start": 1.083,
+            "end": 1.183,
+            "score": 0.826,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "almost",
+            "start": 1.443,
+            "end": 1.903,
+            "score": 0.791,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over.",
+            "start": 2.063,
+            "end": 2.303,
+            "score": 0.759,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "The",
+            "start": 2.364,
+            "end": 2.444,
+            "score": 0.955,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "first",
+            "start": 2.504,
+            "end": 2.864,
+            "score": 0.757,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "televised",
+            "start": 2.884,
+            "end": 3.744,
+            "score": 0.713,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "face-off",
+            "start": 3.905,
+            "end": 4.505,
+            "score": 0.92,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "between",
+            "start": 4.545,
+            "end": 4.865,
+            "score": 0.941,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Hillary",
+            "start": 4.905,
+            "end": 5.225,
+            "score": 0.874,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Clinton",
+            "start": 5.265,
+            "end": 5.546,
+            "score": 0.823,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 5.566,
+            "end": 5.646,
+            "score": 0.903,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Donald",
+            "start": 5.686,
+            "end": 5.966,
+            "score": 0.8,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Trump",
+            "start": 6.006,
+            "end": 6.266,
+            "score": 0.904,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "will",
+            "start": 6.306,
+            "end": 6.526,
+            "score": 0.564,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "get",
+            "start": 6.546,
+            "end": 6.726,
+            "score": 0.791,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "underway",
+            "start": 6.787,
+            "end": 7.167,
+            "score": 0.939,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "in",
+            "start": 7.207,
+            "end": 7.267,
+            "score": 0.955,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "less",
+            "start": 7.327,
+            "end": 7.527,
+            "score": 0.884,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "than",
+            "start": 7.567,
+            "end": 7.687,
+            "score": 0.886,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "four",
+            "start": 7.747,
+            "end": 7.927,
+            "score": 0.94,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "hours",
+            "start": 7.967,
+            "end": 8.227,
+            "score": 0.877,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "from",
+            "start": 8.268,
+            "end": 8.408,
+            "score": 0.779,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "now.",
+            "start": 8.448,
+            "end": 8.688,
+            "score": 0.939,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "It's",
+            "start": 8.788,
+            "end": 8.948,
+            "score": 0.773,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "expected",
+            "start": 9.468,
+            "end": 10.029,
+            "score": 0.826,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 10.069,
+            "end": 10.129,
+            "score": 0.99,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 10.169,
+            "end": 10.309,
+            "score": 0.846,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 10.349,
+            "end": 10.429,
+            "score": 0.829,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "most",
+            "start": 10.569,
+            "end": 10.949,
+            "score": 0.746,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "watched",
+            "start": 11.109,
+            "end": 11.53,
+            "score": 0.86,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "presidential",
+            "start": 11.67,
+            "end": 12.27,
+            "score": 0.913,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "debate",
+            "start": 12.33,
+            "end": 12.71,
+            "score": 0.896,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "in",
+            "start": 12.831,
+            "end": 12.931,
+            "score": 0.914,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "history",
+            "start": 12.971,
+            "end": 13.351,
+            "score": 0.862,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 13.411,
+            "end": 13.491,
+            "score": 0.955,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "could",
+            "start": 13.551,
+            "end": 13.771,
+            "score": 0.823,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "even",
+            "start": 13.831,
+            "end": 14.031,
+            "score": 0.852,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "rival",
+            "start": 14.131,
+            "end": 14.492,
+            "score": 0.919,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "ratings",
+            "start": 14.532,
+            "end": 14.952,
+            "score": 0.76,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "seen",
+            "start": 15.072,
+            "end": 15.252,
+            "score": 0.982,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "during",
+            "start": 15.272,
+            "end": 15.512,
+            "score": 0.838,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 15.532,
+            "end": 15.632,
+            "score": 0.709,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Super",
+            "start": 15.693,
+            "end": 16.033,
+            "score": 0.944,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Bowl.",
+            "start": 16.073,
+            "end": 16.293,
+            "score": 0.558,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Yoon-jin",
+            "start": 16.713,
+            "end": 17.174,
+            "score": 0.697,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "reports.",
+            "start": 17.274,
+            "end": 17.714,
+            "score": 0.869,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Their",
+            "start": 20.055,
+            "end": 20.836,
+            "score": 0.755,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "first",
+            "start": 20.876,
+            "end": 21.136,
+            "score": 0.869,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "historic",
+            "start": 21.196,
+            "end": 21.677,
+            "score": 0.82,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "face-off",
+            "start": 21.717,
+            "end": 22.197,
+            "score": 0.722,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "is",
+            "start": 22.257,
+            "end": 22.357,
+            "score": 0.719,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "almost",
+            "start": 22.497,
+            "end": 22.877,
+            "score": 0.767,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "here.",
+            "start": 22.937,
+            "end": 23.178,
+            "score": 0.833,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Democratic",
+            "start": 24.057,
+            "end": 24.497,
+            "score": 0.922,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "presidential",
+            "start": 24.538,
+            "end": 25.018,
+            "score": 0.873,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "candidate",
+            "start": 25.058,
+            "end": 25.518,
+            "score": 0.82,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Hillary",
+            "start": 25.559,
+            "end": 25.879,
+            "score": 0.815,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Clinton",
+            "start": 25.899,
+            "end": 26.379,
+            "score": 0.935,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 26.499,
+            "end": 26.579,
+            "score": 0.98,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "her",
+            "start": 26.599,
+            "end": 26.68,
+            "score": 0.174,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Republican",
+            "start": 26.72,
+            "end": 27.22,
+            "score": 0.899,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "rival",
+            "start": 27.26,
+            "end": 27.58,
+            "score": 0.835,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Donald",
+            "start": 27.6,
+            "end": 27.961,
+            "score": 0.922,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Trump",
+            "start": 28.021,
+            "end": 28.381,
+            "score": 0.858,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "are",
+            "start": 28.521,
+            "end": 28.621,
+            "score": 0.794,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "gearing",
+            "start": 28.641,
+            "end": 28.962,
+            "score": 0.756,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "up",
+            "start": 28.982,
+            "end": 29.062,
+            "score": 0.258,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "for",
+            "start": 29.082,
+            "end": 29.182,
+            "score": 0.854,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "their",
+            "start": 29.202,
+            "end": 29.342,
+            "score": 0.895,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "first",
+            "start": 29.382,
+            "end": 29.622,
+            "score": 0.817,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "debate",
+            "start": 29.662,
+            "end": 30.003,
+            "score": 0.889,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "on",
+            "start": 30.103,
+            "end": 30.183,
+            "score": 0.82,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Monday",
+            "start": 30.263,
+            "end": 30.603,
+            "score": 0.898,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "night",
+            "start": 30.723,
+            "end": 31.004,
+            "score": 0.743,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "in",
+            "start": 31.144,
+            "end": 31.224,
+            "score": 0.642,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "one",
+            "start": 31.284,
+            "end": 31.364,
+            "score": 0.92,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 31.404,
+            "end": 31.444,
+            "score": 1.0,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "this",
+            "start": 31.484,
+            "end": 31.584,
+            "score": 0.672,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "century's",
+            "start": 31.624,
+            "end": 32.005,
+            "score": 0.633,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "most",
+            "start": 32.105,
+            "end": 32.325,
+            "score": 0.832,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "anticipated",
+            "start": 32.445,
+            "end": 33.186,
+            "score": 0.92,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "TV",
+            "start": 33.266,
+            "end": 33.566,
+            "score": 0.694,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "events.",
+            "start": 33.646,
+            "end": 34.007,
+            "score": 0.91,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Moderated",
+            "start": 34.87,
+            "end": 35.51,
+            "score": 0.831,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "by",
+            "start": 35.59,
+            "end": 35.71,
+            "score": 0.65,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "NBC",
+            "start": 35.73,
+            "end": 36.231,
+            "score": 0.754,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "News",
+            "start": 36.251,
+            "end": 36.471,
+            "score": 0.968,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "anchor",
+            "start": 36.531,
+            "end": 36.771,
+            "score": 0.847,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Lester",
+            "start": 36.831,
+            "end": 37.191,
+            "score": 0.67,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Holt,",
+            "start": 37.231,
+            "end": 37.551,
+            "score": 0.814,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "it's",
+            "start": 37.711,
+            "end": 37.851,
+            "score": 0.756,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "a",
+            "start": 37.892,
+            "end": 37.932,
+            "score": 0.498,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "90-minute",
+            "start": 37.952,
+            "end": 38.532,
+            "score": 0.778,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "session",
+            "start": 38.572,
+            "end": 39.012,
+            "score": 0.827,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "starting",
+            "start": 39.052,
+            "end": 39.352,
+            "score": 0.922,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "at",
+            "start": 39.392,
+            "end": 39.472,
+            "score": 0.51,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "9"
+        },
+        {
+            "word": "p.m.",
+            "start": 39.772,
+            "end": 40.093,
+            "score": 0.914,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "at",
+            "start": 40.153,
+            "end": 40.213,
+            "score": 0.964,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "New",
+            "start": 40.273,
+            "end": 40.353,
+            "score": 0.958,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "York's",
+            "start": 40.373,
+            "end": 40.593,
+            "score": 0.884,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Hofstra",
+            "start": 40.633,
+            "end": 41.113,
+            "score": 0.817,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "University.",
+            "start": 41.133,
+            "end": 41.713,
+            "score": 0.849,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Clinton",
+            "start": 42.514,
+            "end": 42.974,
+            "score": 0.85,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 43.014,
+            "end": 43.114,
+            "score": 0.681,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Trump",
+            "start": 43.174,
+            "end": 43.494,
+            "score": 0.984,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "are",
+            "start": 43.594,
+            "end": 43.674,
+            "score": 0.835,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "expected",
+            "start": 43.734,
+            "end": 44.235,
+            "score": 0.878,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "to",
+            "start": 44.275,
+            "end": 44.375,
+            "score": 0.826,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "cover",
+            "start": 44.455,
+            "end": 44.695,
+            "score": 0.87,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "topics",
+            "start": 44.735,
+            "end": 45.275,
+            "score": 0.809,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "including",
+            "start": 45.355,
+            "end": 45.715,
+            "score": 0.879,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "foreign",
+            "start": 45.755,
+            "end": 46.036,
+            "score": 0.781,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "policy",
+            "start": 46.056,
+            "end": 46.516,
+            "score": 0.876,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 46.596,
+            "end": 46.676,
+            "score": 0.98,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "national",
+            "start": 46.736,
+            "end": 47.116,
+            "score": 0.838,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "security",
+            "start": 47.156,
+            "end": 47.716,
+            "score": 0.814,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "issues.",
+            "start": 47.816,
+            "end": 48.237,
+            "score": 0.786,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Clinton",
+            "start": 48.957,
+            "end": 49.317,
+            "score": 0.829,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "has",
+            "start": 49.337,
+            "end": 49.477,
+            "score": 0.826,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "three",
+            "start": 49.557,
+            "end": 49.777,
+            "score": 0.844,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "decades",
+            "start": 49.857,
+            "end": 50.298,
+            "score": 0.841,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 50.338,
+            "end": 50.398,
+            "score": 0.75,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "experience",
+            "start": 50.458,
+            "end": 51.118,
+            "score": 0.891,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "in",
+            "start": 51.178,
+            "end": 51.258,
+            "score": 0.962,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "politics",
+            "start": 51.318,
+            "end": 51.878,
+            "score": 0.807,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 52.058,
+            "end": 52.159,
+            "score": 0.571,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "a",
+            "start": 52.199,
+            "end": 52.219,
+            "score": 0.989,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "long",
+            "start": 52.279,
+            "end": 52.519,
+            "score": 0.811,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "history",
+            "start": 52.559,
+            "end": 52.959,
+            "score": 0.788,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 52.999,
+            "end": 53.079,
+            "score": 0.674,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "high-profile",
+            "start": 53.139,
+            "end": 53.799,
+            "score": 0.863,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "debates.",
+            "start": 53.839,
+            "end": 54.26,
+            "score": 0.887,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Last",
+            "start": 55.1,
+            "end": 55.3,
+            "score": 0.918,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Wednesday,",
+            "start": 55.36,
+            "end": 55.76,
+            "score": 0.724,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "she",
+            "start": 55.8,
+            "end": 55.92,
+            "score": 0.846,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "put",
+            "start": 55.96,
+            "end": 56.1,
+            "score": 0.889,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "a",
+            "start": 56.14,
+            "end": 56.2,
+            "score": 0.637,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "pause",
+            "start": 56.281,
+            "end": 56.601,
+            "score": 0.802,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "on",
+            "start": 56.681,
+            "end": 56.781,
+            "score": 0.838,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "campaigning",
+            "start": 56.841,
+            "end": 57.501,
+            "score": 0.883,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "to",
+            "start": 57.561,
+            "end": 57.661,
+            "score": 0.812,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "prepare",
+            "start": 57.721,
+            "end": 58.161,
+            "score": 0.811,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "for",
+            "start": 58.201,
+            "end": 58.302,
+            "score": 0.987,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 58.342,
+            "end": 58.422,
+            "score": 0.836,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "debate.",
+            "start": 58.462,
+            "end": 58.862,
+            "score": 0.897,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "And",
+            "start": 59.845,
+            "end": 59.945,
+            "score": 0.928,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Donald",
+            "start": 59.965,
+            "end": 60.305,
+            "score": 0.889,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Trump,",
+            "start": 60.325,
+            "end": 60.606,
+            "score": 0.83,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "who",
+            "start": 60.726,
+            "end": 60.866,
+            "score": 0.84,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "vanquished",
+            "start": 60.926,
+            "end": 61.466,
+            "score": 0.764,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "nearly",
+            "start": 61.527,
+            "end": 61.827,
+            "score": 0.839,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "a",
+            "start": 61.907,
+            "end": 61.947,
+            "score": 0.515,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "dozen",
+            "start": 62.007,
+            "end": 62.287,
+            "score": 0.774,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "opponents",
+            "start": 62.327,
+            "end": 62.788,
+            "score": 0.873,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "in",
+            "start": 62.808,
+            "end": 62.868,
+            "score": 0.744,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 62.888,
+            "end": 62.948,
+            "score": 0.997,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Republican",
+            "start": 62.988,
+            "end": 63.448,
+            "score": 0.864,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "debates,",
+            "start": 63.488,
+            "end": 63.909,
+            "score": 0.816,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "has",
+            "start": 64.169,
+            "end": 64.289,
+            "score": 0.885,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "also",
+            "start": 64.349,
+            "end": 64.569,
+            "score": 0.831,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "been",
+            "start": 64.589,
+            "end": 64.729,
+            "score": 0.881,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "getting",
+            "start": 64.749,
+            "end": 64.99,
+            "score": 0.88,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "ready",
+            "start": 65.05,
+            "end": 65.31,
+            "score": 0.974,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "while",
+            "start": 65.39,
+            "end": 65.57,
+            "score": 0.912,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "on",
+            "start": 65.63,
+            "end": 65.67,
+            "score": 0.994,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 65.71,
+            "end": 65.77,
+            "score": 0.999,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "campaign",
+            "start": 65.81,
+            "end": 66.211,
+            "score": 0.936,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "trail.",
+            "start": 66.271,
+            "end": 66.591,
+            "score": 0.682,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "It's",
+            "start": 67.372,
+            "end": 67.492,
+            "score": 0.856,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "reported",
+            "start": 67.532,
+            "end": 67.892,
+            "score": 0.915,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "that",
+            "start": 67.932,
+            "end": 68.032,
+            "score": 0.88,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "he's",
+            "start": 68.052,
+            "end": 68.212,
+            "score": 0.537,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "been",
+            "start": 68.232,
+            "end": 68.393,
+            "score": 0.709,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "studying",
+            "start": 68.473,
+            "end": 68.913,
+            "score": 0.75,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Clinton's",
+            "start": 68.973,
+            "end": 69.353,
+            "score": 0.776,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "past",
+            "start": 69.393,
+            "end": 69.654,
+            "score": 0.876,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "debates",
+            "start": 69.674,
+            "end": 70.094,
+            "score": 0.877,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "to",
+            "start": 70.194,
+            "end": 70.294,
+            "score": 0.998,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "find",
+            "start": 70.354,
+            "end": 70.554,
+            "score": 0.772,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "flaws",
+            "start": 70.634,
+            "end": 70.955,
+            "score": 0.685,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "in",
+            "start": 70.995,
+            "end": 71.055,
+            "score": 0.996,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "her",
+            "start": 71.075,
+            "end": 71.195,
+            "score": 0.678,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "stances",
+            "start": 71.235,
+            "end": 71.735,
+            "score": 0.851,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "on",
+            "start": 71.816,
+            "end": 71.896,
+            "score": 0.832,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "national",
+            "start": 71.936,
+            "end": 72.276,
+            "score": 0.906,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "issues,",
+            "start": 72.376,
+            "end": 72.736,
+            "score": 0.774,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "with",
+            "start": 73.097,
+            "end": 73.197,
+            "score": 1.0,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 73.217,
+            "end": 73.297,
+            "score": 0.84,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "help",
+            "start": 73.337,
+            "end": 73.477,
+            "score": 0.832,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 73.517,
+            "end": 73.577,
+            "score": 0.75,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Steve",
+            "start": 73.637,
+            "end": 73.937,
+            "score": 0.92,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Benin,",
+            "start": 73.977,
+            "end": 74.358,
+            "score": 0.775,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 74.518,
+            "end": 74.638,
+            "score": 0.737,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "CEO",
+            "start": 74.698,
+            "end": 75.339,
+            "score": 0.812,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 75.399,
+            "end": 75.479,
+            "score": 0.954,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 75.519,
+            "end": 75.599,
+            "score": 0.831,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Trump",
+            "start": 75.639,
+            "end": 75.859,
+            "score": 0.881,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "campaign",
+            "start": 75.899,
+            "end": 76.4,
+            "score": 0.794,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 76.48,
+            "end": 76.58,
+            "score": 0.856,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "others",
+            "start": 76.72,
+            "end": 76.98,
+            "score": 0.825,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "on",
+            "start": 77.04,
+            "end": 77.12,
+            "score": 0.676,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "his",
+            "start": 77.16,
+            "end": 77.26,
+            "score": 0.801,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "team.",
+            "start": 77.34,
+            "end": 77.561,
+            "score": 0.982,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Just",
+            "start": 78.63,
+            "end": 78.81,
+            "score": 0.997,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "six",
+            "start": 78.89,
+            "end": 79.131,
+            "score": 0.822,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "weeks",
+            "start": 79.211,
+            "end": 79.511,
+            "score": 0.858,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "ahead",
+            "start": 79.551,
+            "end": 79.751,
+            "score": 0.616,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 79.771,
+            "end": 79.811,
+            "score": 0.918,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Election",
+            "start": 79.871,
+            "end": 80.252,
+            "score": 0.989,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Day,",
+            "start": 80.292,
+            "end": 80.532,
+            "score": 0.798,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 80.672,
+            "end": 80.772,
+            "score": 0.708,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "polls",
+            "start": 80.832,
+            "end": 81.213,
+            "score": 0.797,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "show",
+            "start": 81.333,
+            "end": 81.493,
+            "score": 0.919,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 81.513,
+            "end": 81.593,
+            "score": 0.831,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "two",
+            "start": 81.613,
+            "end": 81.753,
+            "score": 0.958,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "candidates",
+            "start": 81.793,
+            "end": 82.214,
+            "score": 0.892,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "neck",
+            "start": 82.274,
+            "end": 82.434,
+            "score": 0.84,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 82.494,
+            "end": 82.594,
+            "score": 0.776,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "neck.",
+            "start": 82.654,
+            "end": 82.954,
+            "score": 0.901,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "A",
+            "start": 83.695,
+            "end": 83.735,
+            "score": 0.985,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "poll",
+            "start": 83.775,
+            "end": 83.975,
+            "score": 0.66,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "released",
+            "start": 84.015,
+            "end": 84.296,
+            "score": 0.834,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "on",
+            "start": 84.336,
+            "end": 84.416,
+            "score": 0.866,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Sunday",
+            "start": 84.476,
+            "end": 84.896,
+            "score": 0.82,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "by",
+            "start": 84.956,
+            "end": 85.057,
+            "score": 0.79,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "ABC",
+            "start": 85.137,
+            "end": 85.457,
+            "score": 0.744,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "News",
+            "start": 85.497,
+            "end": 85.697,
+            "score": 0.741,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 85.757,
+            "end": 85.837,
+            "score": 0.371,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "The",
+            "start": 85.857,
+            "end": 85.917,
+            "score": 0.99,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Washington",
+            "start": 85.957,
+            "end": 86.418,
+            "score": 0.854,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Post",
+            "start": 86.478,
+            "end": 86.878,
+            "score": 0.784,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "showed",
+            "start": 86.998,
+            "end": 87.239,
+            "score": 0.851,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "voters",
+            "start": 87.299,
+            "end": 87.679,
+            "score": 0.916,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "are",
+            "start": 87.739,
+            "end": 87.839,
+            "score": 0.744,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "split,",
+            "start": 87.899,
+            "end": 88.28,
+            "score": 0.837,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "with",
+            "start": 88.68,
+            "end": 89.061,
+            "score": 0.674,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "46"
+        },
+        {
+            "word": "percent",
+            "start": 89.321,
+            "end": 89.621,
+            "score": 0.696,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "for",
+            "start": 89.641,
+            "end": 89.781,
+            "score": 0.72,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Clinton",
+            "start": 89.861,
+            "end": 90.382,
+            "score": 0.791,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "and",
+            "start": 90.442,
+            "end": 90.542,
+            "score": 0.845,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "44"
+        },
+        {
+            "word": "percent",
+            "start": 91.163,
+            "end": 91.463,
+            "score": 0.809,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "for",
+            "start": 91.483,
+            "end": 91.643,
+            "score": 0.747,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Trump.",
+            "start": 91.743,
+            "end": 92.084,
+            "score": 0.84,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Well",
+            "start": 92.404,
+            "end": 92.584,
+            "score": 0.868,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "within",
+            "start": 92.624,
+            "end": 93.045,
+            "score": 0.822,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 93.145,
+            "end": 93.225,
+            "score": 0.874,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "poll's",
+            "start": 93.265,
+            "end": 93.505,
+            "score": 0.671,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "four-and-a-half",
+            "start": 93.545,
+            "end": 94.046,
+            "score": 0.688,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "percentage",
+            "start": 94.086,
+            "end": 94.466,
+            "score": 0.827,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "point",
+            "start": 94.566,
+            "end": 94.906,
+            "score": 0.728,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "margin",
+            "start": 95.027,
+            "end": 95.327,
+            "score": 0.814,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 95.347,
+            "end": 95.387,
+            "score": 0.998,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "error.",
+            "start": 95.507,
+            "end": 95.707,
+            "score": 0.876,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Described",
+            "start": 96.628,
+            "end": 97.349,
+            "score": 0.751,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "as",
+            "start": 97.369,
+            "end": 97.409,
+            "score": 0.002,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Debate",
+            "start": 97.449,
+            "end": 97.869,
+            "score": 0.85,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 97.929,
+            "end": 98.009,
+            "score": 0.924,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 98.049,
+            "end": 98.13,
+            "score": 0.99,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Century,",
+            "start": 98.19,
+            "end": 98.71,
+            "score": 0.783,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Monday",
+            "start": 98.91,
+            "end": 99.191,
+            "score": 0.909,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "night's",
+            "start": 99.251,
+            "end": 99.471,
+            "score": 0.717,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "showdown",
+            "start": 99.511,
+            "end": 100.031,
+            "score": 0.878,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "is",
+            "start": 100.151,
+            "end": 100.231,
+            "score": 0.603,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "expected",
+            "start": 100.272,
+            "end": 100.712,
+            "score": 0.922,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "to",
+            "start": 100.752,
+            "end": 100.832,
+            "score": 0.919,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "draw",
+            "start": 100.872,
+            "end": 101.112,
+            "score": 0.88,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "more",
+            "start": 101.152,
+            "end": 101.272,
+            "score": 0.75,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "than",
+            "start": 101.312,
+            "end": 101.433,
+            "score": 0.874,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "100"
+        },
+        {
+            "word": "million",
+            "start": 101.933,
+            "end": 102.253,
+            "score": 0.902,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "viewers",
+            "start": 102.273,
+            "end": 102.614,
+            "score": 0.51,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "in",
+            "start": 102.674,
+            "end": 102.754,
+            "score": 0.418,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 102.774,
+            "end": 102.854,
+            "score": 0.832,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "states",
+            "start": 102.914,
+            "end": 103.254,
+            "score": 0.816,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "alone.",
+            "start": 103.414,
+            "end": 103.835,
+            "score": 0.803,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "And",
+            "start": 104.495,
+            "end": 104.576,
+            "score": 0.841,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "with",
+            "start": 104.596,
+            "end": 104.716,
+            "score": 0.874,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 104.736,
+            "end": 104.796,
+            "score": 0.994,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "rest",
+            "start": 104.836,
+            "end": 104.996,
+            "score": 0.755,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "of",
+            "start": 105.036,
+            "end": 105.096,
+            "score": 0.767,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 105.116,
+            "end": 105.196,
+            "score": 0.838,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "world",
+            "start": 105.236,
+            "end": 105.436,
+            "score": 0.81,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "eyeing",
+            "start": 105.616,
+            "end": 105.777,
+            "score": 0.92,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "this",
+            "start": 105.817,
+            "end": 105.957,
+            "score": 0.835,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "crucial",
+            "start": 106.037,
+            "end": 106.477,
+            "score": 0.93,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "point",
+            "start": 106.577,
+            "end": 106.858,
+            "score": 0.94,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "in",
+            "start": 106.918,
+            "end": 106.978,
+            "score": 0.977,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "the",
+            "start": 106.998,
+            "end": 107.078,
+            "score": 0.835,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "U.S.",
+            "start": 107.178,
+            "end": 107.398,
+            "score": 0.676,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "election,",
+            "start": 107.478,
+            "end": 108.119,
+            "score": 0.575,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "it'll",
+            "start": 108.259,
+            "end": 108.459,
+            "score": 0.955,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "be",
+            "start": 108.499,
+            "end": 108.579,
+            "score": 0.718,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "streamed",
+            "start": 108.639,
+            "end": 108.94,
+            "score": 0.863,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "live",
+            "start": 109.02,
+            "end": 109.24,
+            "score": 0.787,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "online",
+            "start": 109.36,
+            "end": 109.82,
+            "score": 0.776,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "through",
+            "start": 109.86,
+            "end": 110.081,
+            "score": 0.694,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "platforms",
+            "start": 110.121,
+            "end": 110.681,
+            "score": 0.824,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "like",
+            "start": 110.721,
+            "end": 110.861,
+            "score": 0.837,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "YouTube.",
+            "start": 110.881,
+            "end": 111.362,
+            "score": 0.728,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Lee",
+            "start": 112.343,
+            "end": 112.423,
+            "score": 0.168,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Eun-shin,",
+            "start": 112.443,
+            "end": 112.763,
+            "score": 0.496,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "Arirang",
+            "start": 112.943,
+            "end": 113.244,
+            "score": 0.605,
+            "speaker": "SPEAKER_01"
+        },
+        {
+            "word": "News.",
+            "start": 113.264,
+            "end": 113.444,
+            "score": 0.592,
+            "speaker": "SPEAKER_01"
+        }
+    ]
+}

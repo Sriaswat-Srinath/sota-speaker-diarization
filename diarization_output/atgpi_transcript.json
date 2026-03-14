@@ -1,0 +1,5603 @@
+{
+    "segments": [
+        {
+            "start": 0.031,
+            "end": 0.491,
+            "text": " There's this.",
+            "words": [
+                {
+                    "word": "There's",
+                    "start": 0.031,
+                    "end": 0.251,
+                    "score": 0.777,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "this.",
+                    "start": 0.291,
+                    "end": 0.491,
+                    "score": 0.863,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.055644814214772645,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 1.072,
+            "end": 4.614,
+            "text": "I have a little news that I'd like to give you as well, and it has to do with this program.",
+            "words": [
+                {
+                    "word": "I",
+                    "start": 1.072,
+                    "end": 1.132,
+                    "score": 0.855,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "have",
+                    "start": 1.172,
+                    "end": 1.312,
+                    "score": 0.864,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 1.332,
+                    "end": 1.372,
+                    "score": 0.484,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "little",
+                    "start": 1.412,
+                    "end": 1.592,
+                    "score": 0.919,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "news",
+                    "start": 1.652,
+                    "end": 1.832,
+                    "score": 0.922,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "that",
+                    "start": 1.872,
+                    "end": 1.992,
+                    "score": 0.897,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'd",
+                    "start": 2.012,
+                    "end": 2.112,
+                    "score": 0.823,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "like",
+                    "start": 2.132,
+                    "end": 2.272,
+                    "score": 0.807,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 2.312,
+                    "end": 2.372,
+                    "score": 0.757,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "give",
+                    "start": 2.412,
+                    "end": 2.572,
+                    "score": 0.87,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 2.592,
+                    "end": 2.733,
+                    "score": 0.793,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "as",
+                    "start": 2.833,
+                    "end": 2.913,
+                    "score": 0.885,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "well,",
+                    "start": 2.973,
+                    "end": 3.133,
+                    "score": 0.909,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 3.173,
+                    "end": 3.253,
+                    "score": 0.757,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it",
+                    "start": 3.273,
+                    "end": 3.333,
+                    "score": 0.71,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "has",
+                    "start": 3.393,
+                    "end": 3.533,
+                    "score": 0.964,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 3.573,
+                    "end": 3.633,
+                    "score": 0.751,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "do",
+                    "start": 3.653,
+                    "end": 3.733,
+                    "score": 0.99,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "with",
+                    "start": 3.753,
+                    "end": 3.853,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "this",
+                    "start": 3.893,
+                    "end": 4.033,
+                    "score": 0.768,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "program.",
+                    "start": 4.153,
+                    "end": 4.614,
+                    "score": 0.856,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.055644814214772645,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 5.074,
+            "end": 20.002,
+            "text": "I have been absolutely delighted for the last five years to be working with some of the most talented people in television news, just really stellar, stellar producers, writers, researchers, reporters, just remarkable people here at CNN.",
+            "words": [
+                {
+                    "word": "I",
+                    "start": 5.074,
+                    "end": 5.134,
+                    "score": 0.712,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "have",
+                    "start": 5.154,
+                    "end": 5.274,
+                    "score": 0.871,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "been",
+                    "start": 5.314,
+                    "end": 5.434,
+                    "score": 1.0,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "absolutely",
+                    "start": 5.734,
+                    "end": 6.335,
+                    "score": 0.765,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "delighted",
+                    "start": 6.395,
+                    "end": 6.875,
+                    "score": 0.811,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "for",
+                    "start": 6.935,
+                    "end": 7.015,
+                    "score": 0.853,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 7.055,
+                    "end": 7.135,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "last",
+                    "start": 7.175,
+                    "end": 7.395,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "five",
+                    "start": 7.515,
+                    "end": 7.795,
+                    "score": 0.839,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "years",
+                    "start": 7.835,
+                    "end": 8.075,
+                    "score": 0.749,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 8.115,
+                    "end": 8.196,
+                    "score": 0.876,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 8.236,
+                    "end": 8.336,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "working",
+                    "start": 8.376,
+                    "end": 8.656,
+                    "score": 0.893,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "with",
+                    "start": 8.696,
+                    "end": 8.836,
+                    "score": 0.883,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "some",
+                    "start": 9.316,
+                    "end": 9.496,
+                    "score": 0.749,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 9.536,
+                    "end": 9.596,
+                    "score": 0.828,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 9.636,
+                    "end": 9.756,
+                    "score": 0.823,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "most",
+                    "start": 9.816,
+                    "end": 10.017,
+                    "score": 0.737,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "talented",
+                    "start": 10.377,
+                    "end": 10.897,
+                    "score": 0.807,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "people",
+                    "start": 10.937,
+                    "end": 11.257,
+                    "score": 0.696,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "in",
+                    "start": 11.417,
+                    "end": 11.557,
+                    "score": 0.805,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "television",
+                    "start": 12.018,
+                    "end": 12.518,
+                    "score": 0.828,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "news,",
+                    "start": 12.578,
+                    "end": 12.758,
+                    "score": 0.882,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "just",
+                    "start": 12.818,
+                    "end": 12.958,
+                    "score": 0.888,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "really",
+                    "start": 13.118,
+                    "end": 13.398,
+                    "score": 0.816,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "stellar,",
+                    "start": 13.619,
+                    "end": 14.079,
+                    "score": 0.886,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "stellar",
+                    "start": 14.199,
+                    "end": 14.579,
+                    "score": 0.889,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "producers,",
+                    "start": 14.619,
+                    "end": 15.139,
+                    "score": 0.897,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "writers,",
+                    "start": 15.76,
+                    "end": 16.14,
+                    "score": 0.825,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "researchers,",
+                    "start": 16.22,
+                    "end": 16.76,
+                    "score": 0.829,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "reporters,",
+                    "start": 17.321,
+                    "end": 17.841,
+                    "score": 0.853,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "just",
+                    "start": 17.901,
+                    "end": 18.041,
+                    "score": 0.914,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "remarkable",
+                    "start": 18.141,
+                    "end": 18.801,
+                    "score": 0.844,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "people",
+                    "start": 18.861,
+                    "end": 19.082,
+                    "score": 0.825,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "here",
+                    "start": 19.142,
+                    "end": 19.302,
+                    "score": 0.814,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 19.362,
+                    "end": 19.422,
+                    "score": 0.774,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "CNN.",
+                    "start": 19.502,
+                    "end": 20.002,
+                    "score": 0.733,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.055644814214772645,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 21.003,
+            "end": 24.985,
+            "text": "And so it is really tough to tell you that I'm going to be leaving.",
+            "words": [
+                {
+                    "word": "And",
+                    "start": 21.003,
+                    "end": 21.103,
+                    "score": 0.853,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "so",
+                    "start": 21.183,
+                    "end": 21.343,
+                    "score": 0.876,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it",
+                    "start": 21.463,
+                    "end": 21.543,
+                    "score": 0.85,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "is",
+                    "start": 21.623,
+                    "end": 21.703,
+                    "score": 0.818,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "really",
+                    "start": 21.883,
+                    "end": 22.183,
+                    "score": 0.744,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "tough",
+                    "start": 22.263,
+                    "end": 22.964,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 23.004,
+                    "end": 23.124,
+                    "score": 0.841,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "tell",
+                    "start": 23.184,
+                    "end": 23.384,
+                    "score": 0.825,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 23.404,
+                    "end": 23.484,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "that",
+                    "start": 23.524,
+                    "end": 23.604,
+                    "score": 0.958,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'm",
+                    "start": 23.624,
+                    "end": 23.744,
+                    "score": 0.598,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "going",
+                    "start": 23.764,
+                    "end": 23.904,
+                    "score": 0.854,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 23.944,
+                    "end": 23.984,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 24.024,
+                    "end": 24.144,
+                    "score": 0.79,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "leaving.",
+                    "start": 24.585,
+                    "end": 24.985,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.055644814214772645,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 25.916,
+            "end": 26.356,
+            "text": " Kind of.",
+            "words": [
+                {
+                    "word": "Kind",
+                    "start": 25.916,
+                    "end": 26.216,
+                    "score": 0.921,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of.",
+                    "start": 26.276,
+                    "end": 26.356,
+                    "score": 0.94,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.1101357083544772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 26.576,
+            "end": 33.658,
+            "text": "It's sort of weird, but I'm going to leave this time slot at 12 noon, and I'm going to make the jump and follow my friends over at HLN.",
+            "words": [
+                {
+                    "word": "It's",
+                    "start": 26.576,
+                    "end": 26.676,
+                    "score": 0.95,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "sort",
+                    "start": 26.796,
+                    "end": 26.956,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 26.996,
+                    "end": 27.036,
+                    "score": 0.772,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "weird,",
+                    "start": 27.056,
+                    "end": 27.296,
+                    "score": 0.791,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "but",
+                    "start": 27.356,
+                    "end": 27.496,
+                    "score": 0.843,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'm",
+                    "start": 27.536,
+                    "end": 27.636,
+                    "score": 0.691,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "going",
+                    "start": 27.656,
+                    "end": 27.776,
+                    "score": 0.841,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 27.796,
+                    "end": 27.836,
+                    "score": 0.974,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "leave",
+                    "start": 27.896,
+                    "end": 28.076,
+                    "score": 0.839,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "this",
+                    "start": 28.216,
+                    "end": 28.417,
+                    "score": 0.916,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "time",
+                    "start": 28.517,
+                    "end": 28.797,
+                    "score": 0.823,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "slot",
+                    "start": 28.817,
+                    "end": 29.057,
+                    "score": 0.827,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 29.077,
+                    "end": 29.117,
+                    "score": 0.992,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "12"
+                },
+                {
+                    "word": "noon,",
+                    "start": 29.517,
+                    "end": 29.777,
+                    "score": 0.851,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 30.157,
+                    "end": 30.237,
+                    "score": 0.883,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'm",
+                    "start": 30.277,
+                    "end": 30.357,
+                    "score": 0.83,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "going",
+                    "start": 30.377,
+                    "end": 30.477,
+                    "score": 0.794,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 30.497,
+                    "end": 30.537,
+                    "score": 0.964,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "make",
+                    "start": 30.577,
+                    "end": 30.717,
+                    "score": 0.875,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 30.757,
+                    "end": 30.857,
+                    "score": 0.827,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "jump",
+                    "start": 30.877,
+                    "end": 31.097,
+                    "score": 0.968,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 31.157,
+                    "end": 31.237,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "follow",
+                    "start": 31.277,
+                    "end": 31.577,
+                    "score": 0.784,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "my",
+                    "start": 31.617,
+                    "end": 31.757,
+                    "score": 0.726,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "friends",
+                    "start": 31.837,
+                    "end": 32.177,
+                    "score": 0.787,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over",
+                    "start": 32.337,
+                    "end": 32.557,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 32.717,
+                    "end": 32.797,
+                    "score": 0.784,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "HLN.",
+                    "start": 33.078,
+                    "end": 33.658,
+                    "score": 0.688,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.1101357083544772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 33.778,
+            "end": 38.399,
+            "text": "You've already heard that Michaela Pereira's jumped over there, Erica Hill's over there, Robin Mead.",
+            "words": [
+                {
+                    "word": "You've",
+                    "start": 33.778,
+                    "end": 33.978,
+                    "score": 0.93,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "already",
+                    "start": 34.018,
+                    "end": 34.258,
+                    "score": 0.822,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "heard",
+                    "start": 34.318,
+                    "end": 34.518,
+                    "score": 0.657,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "that",
+                    "start": 34.558,
+                    "end": 34.678,
+                    "score": 0.829,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Michaela",
+                    "start": 34.738,
+                    "end": 35.178,
+                    "score": 0.722,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Pereira's",
+                    "start": 35.218,
+                    "end": 35.778,
+                    "score": 0.672,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "jumped",
+                    "start": 35.818,
+                    "end": 36.058,
+                    "score": 0.926,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over",
+                    "start": 36.118,
+                    "end": 36.278,
+                    "score": 0.797,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "there,",
+                    "start": 36.338,
+                    "end": 36.498,
+                    "score": 0.721,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Erica",
+                    "start": 36.578,
+                    "end": 36.838,
+                    "score": 0.476,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Hill's",
+                    "start": 36.918,
+                    "end": 37.258,
+                    "score": 0.793,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over",
+                    "start": 37.338,
+                    "end": 37.458,
+                    "score": 0.756,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "there,",
+                    "start": 37.498,
+                    "end": 37.678,
+                    "score": 0.606,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Robin",
+                    "start": 37.718,
+                    "end": 38.039,
+                    "score": 0.706,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Mead.",
+                    "start": 38.119,
+                    "end": 38.399,
+                    "score": 0.89,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.1101357083544772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 38.979,
+            "end": 43.24,
+            "text": "So I'm going to jump over to primetime on HLN, 8 p.m. in the fall.",
+            "words": [
+                {
+                    "word": "So",
+                    "start": 38.979,
+                    "end": 39.059,
+                    "score": 0.738,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'm",
+                    "start": 39.079,
+                    "end": 39.139,
+                    "score": 0.659,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "going",
+                    "start": 39.159,
+                    "end": 39.259,
+                    "score": 0.466,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 39.279,
+                    "end": 39.319,
+                    "score": 0.005,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "jump",
+                    "start": 39.339,
+                    "end": 39.539,
+                    "score": 0.769,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over",
+                    "start": 39.619,
+                    "end": 39.799,
+                    "score": 0.834,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 39.919,
+                    "end": 40.059,
+                    "score": 0.696,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "primetime",
+                    "start": 40.099,
+                    "end": 40.619,
+                    "score": 0.889,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "on",
+                    "start": 40.839,
+                    "end": 40.919,
+                    "score": 0.67,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "HLN,",
+                    "start": 41.119,
+                    "end": 41.519,
+                    "score": 0.725,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "8"
+                },
+                {
+                    "word": "p.m.",
+                    "start": 42.019,
+                    "end": 42.419,
+                    "score": 0.756,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "in",
+                    "start": 42.619,
+                    "end": 42.719,
+                    "score": 0.834,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 42.76,
+                    "end": 42.84,
+                    "score": 0.845,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "fall.",
+                    "start": 42.92,
+                    "end": 43.24,
+                    "score": 0.854,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.1101357083544772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 43.76,
+            "end": 44.78,
+            "text": "Super excited to do it.",
+            "words": [
+                {
+                    "word": "Super",
+                    "start": 43.76,
+                    "end": 44.06,
+                    "score": 0.697,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "excited",
+                    "start": 44.1,
+                    "end": 44.46,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 44.48,
+                    "end": 44.52,
+                    "score": 0.849,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "do",
+                    "start": 44.58,
+                    "end": 44.7,
+                    "score": 0.854,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it.",
+                    "start": 44.74,
+                    "end": 44.78,
+                    "score": 0.968,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.1101357083544772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 44.8,
+            "end": 49.441,
+            "text": "We're going to bring, you know, a really unique brand of social and legal issues-oriented programming.",
+            "words": [
+                {
+                    "word": "We're",
+                    "start": 44.8,
+                    "end": 44.9,
+                    "score": 0.693,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "going",
+                    "start": 44.92,
+                    "end": 45.02,
+                    "score": 0.636,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 45.04,
+                    "end": 45.08,
+                    "score": 0.987,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "bring,",
+                    "start": 45.1,
+                    "end": 45.32,
+                    "score": 0.538,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 45.64,
+                    "end": 45.74,
+                    "score": 0.887,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "know,",
+                    "start": 45.76,
+                    "end": 45.86,
+                    "score": 0.976,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 45.92,
+                    "end": 45.98,
+                    "score": 0.802,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "really",
+                    "start": 46.02,
+                    "end": 46.24,
+                    "score": 0.834,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "unique",
+                    "start": 46.34,
+                    "end": 46.58,
+                    "score": 0.86,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "brand",
+                    "start": 46.6,
+                    "end": 46.8,
+                    "score": 0.931,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 46.84,
+                    "end": 46.9,
+                    "score": 0.748,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "social",
+                    "start": 46.96,
+                    "end": 47.28,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 47.3,
+                    "end": 47.36,
+                    "score": 0.789,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "legal",
+                    "start": 47.4,
+                    "end": 47.701,
+                    "score": 0.896,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "issues-oriented",
+                    "start": 47.841,
+                    "end": 48.881,
+                    "score": 0.801,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "programming.",
+                    "start": 48.921,
+                    "end": 49.441,
+                    "score": 0.895,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.1101357083544772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 50.181,
+            "end": 51.481,
+            "text": " to that 8 p.m. spot.",
+            "words": [
+                {
+                    "word": "to",
+                    "start": 50.181,
+                    "end": 50.261,
+                    "score": 0.987,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "that",
+                    "start": 50.301,
+                    "end": 50.421,
+                    "score": 0.887,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "8"
+                },
+                {
+                    "word": "p.m.",
+                    "start": 50.681,
+                    "end": 51.041,
+                    "score": 0.736,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "spot.",
+                    "start": 51.101,
+                    "end": 51.481,
+                    "score": 0.838,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09750215786019552,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 52.421,
+            "end": 59.503,
+            "text": "Lots more news and details about it will follow, but I just wanted to let you know what a privilege it's been at 12 noon to be with you every day.",
+            "words": [
+                {
+                    "word": "Lots",
+                    "start": 52.421,
+                    "end": 52.702,
+                    "score": 0.825,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "more",
+                    "start": 52.782,
+                    "end": 52.942,
+                    "score": 0.755,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "news",
+                    "start": 53.002,
+                    "end": 53.182,
+                    "score": 0.936,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 53.242,
+                    "end": 53.302,
+                    "score": 0.948,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "details",
+                    "start": 53.342,
+                    "end": 53.742,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "about",
+                    "start": 53.802,
+                    "end": 54.022,
+                    "score": 0.81,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it",
+                    "start": 54.042,
+                    "end": 54.102,
+                    "score": 0.739,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "will",
+                    "start": 54.142,
+                    "end": 54.322,
+                    "score": 0.74,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "follow,",
+                    "start": 54.402,
+                    "end": 54.782,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "but",
+                    "start": 54.822,
+                    "end": 54.922,
+                    "score": 0.875,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I",
+                    "start": 54.942,
+                    "end": 55.022,
+                    "score": 0.749,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "just",
+                    "start": 55.042,
+                    "end": 55.182,
+                    "score": 0.797,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "wanted",
+                    "start": 55.222,
+                    "end": 55.422,
+                    "score": 0.362,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 55.442,
+                    "end": 55.482,
+                    "score": 0.862,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "let",
+                    "start": 55.522,
+                    "end": 55.622,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 55.642,
+                    "end": 55.722,
+                    "score": 0.918,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "know",
+                    "start": 55.742,
+                    "end": 55.842,
+                    "score": 0.957,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "what",
+                    "start": 55.862,
+                    "end": 55.962,
+                    "score": 0.9,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 55.982,
+                    "end": 56.022,
+                    "score": 0.498,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "privilege",
+                    "start": 56.082,
+                    "end": 56.422,
+                    "score": 0.901,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it's",
+                    "start": 56.462,
+                    "end": 56.602,
+                    "score": 0.737,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "been",
+                    "start": 56.642,
+                    "end": 56.922,
+                    "score": 0.783,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 57.403,
+                    "end": 57.463,
+                    "score": 0.995,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "12"
+                },
+                {
+                    "word": "noon",
+                    "start": 57.943,
+                    "end": 58.263,
+                    "score": 0.708,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 58.563,
+                    "end": 58.603,
+                    "score": 0.992,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 58.643,
+                    "end": 58.763,
+                    "score": 0.828,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "with",
+                    "start": 58.803,
+                    "end": 58.923,
+                    "score": 0.907,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 58.943,
+                    "end": 59.063,
+                    "score": 0.903,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "every",
+                    "start": 59.123,
+                    "end": 59.303,
+                    "score": 0.942,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "day.",
+                    "start": 59.343,
+                    "end": 59.503,
+                    "score": 0.886,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09750215786019552,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 59.903,
+            "end": 74.446,
+            "text": "And if you will just indulge me for a moment, you see me all the time, but you don't see Christina or Sonya or Lindsay or Robin or Chris or Scotty or Gus and Alex and Ariel and Lainey and Tanju and Dave.",
+            "words": [
+                {
+                    "word": "And",
+                    "start": 59.903,
+                    "end": 60.003,
+                    "score": 0.704,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "if",
+                    "start": 60.043,
+                    "end": 60.103,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 60.143,
+                    "end": 60.243,
+                    "score": 0.985,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "will",
+                    "start": 60.263,
+                    "end": 60.403,
+                    "score": 0.958,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "just",
+                    "start": 60.443,
+                    "end": 60.583,
+                    "score": 0.892,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "indulge",
+                    "start": 60.663,
+                    "end": 60.983,
+                    "score": 0.952,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "me",
+                    "start": 61.023,
+                    "end": 61.103,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "for",
+                    "start": 61.163,
+                    "end": 61.303,
+                    "score": 0.852,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 61.363,
+                    "end": 61.383,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "moment,",
+                    "start": 61.443,
+                    "end": 61.723,
+                    "score": 0.807,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 61.763,
+                    "end": 61.903,
+                    "score": 0.916,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "see",
+                    "start": 61.923,
+                    "end": 62.103,
+                    "score": 0.887,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "me",
+                    "start": 62.163,
+                    "end": 62.323,
+                    "score": 0.696,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "all",
+                    "start": 62.364,
+                    "end": 62.504,
+                    "score": 0.793,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 62.524,
+                    "end": 62.604,
+                    "score": 0.947,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "time,",
+                    "start": 62.644,
+                    "end": 62.864,
+                    "score": 0.808,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "but",
+                    "start": 62.884,
+                    "end": 62.984,
+                    "score": 0.868,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 63.004,
+                    "end": 63.124,
+                    "score": 0.74,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "don't",
+                    "start": 63.164,
+                    "end": 63.344,
+                    "score": 0.788,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "see",
+                    "start": 63.404,
+                    "end": 63.544,
+                    "score": 0.989,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Christina",
+                    "start": 63.584,
+                    "end": 64.164,
+                    "score": 0.897,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "or",
+                    "start": 64.564,
+                    "end": 64.664,
+                    "score": 0.746,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Sonya",
+                    "start": 64.804,
+                    "end": 65.244,
+                    "score": 0.902,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "or",
+                    "start": 65.564,
+                    "end": 65.664,
+                    "score": 0.644,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Lindsay",
+                    "start": 65.824,
+                    "end": 66.324,
+                    "score": 0.872,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "or",
+                    "start": 66.624,
+                    "end": 66.724,
+                    "score": 0.772,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Robin",
+                    "start": 66.844,
+                    "end": 67.285,
+                    "score": 0.939,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "or",
+                    "start": 67.585,
+                    "end": 67.685,
+                    "score": 0.724,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Chris",
+                    "start": 67.805,
+                    "end": 68.185,
+                    "score": 0.653,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "or",
+                    "start": 68.525,
+                    "end": 68.625,
+                    "score": 0.716,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Scotty",
+                    "start": 68.745,
+                    "end": 69.265,
+                    "score": 0.926,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "or",
+                    "start": 69.525,
+                    "end": 69.625,
+                    "score": 0.78,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Gus",
+                    "start": 69.785,
+                    "end": 70.185,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 70.505,
+                    "end": 70.605,
+                    "score": 0.705,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Alex",
+                    "start": 70.865,
+                    "end": 71.185,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 71.285,
+                    "end": 71.365,
+                    "score": 0.838,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Ariel",
+                    "start": 71.525,
+                    "end": 71.925,
+                    "score": 0.804,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 72.185,
+                    "end": 72.286,
+                    "score": 0.729,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Lainey",
+                    "start": 72.366,
+                    "end": 72.746,
+                    "score": 0.837,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 72.866,
+                    "end": 72.946,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Tanju",
+                    "start": 73.046,
+                    "end": 73.646,
+                    "score": 0.806,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 73.826,
+                    "end": 73.926,
+                    "score": 0.769,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "Dave.",
+                    "start": 74.066,
+                    "end": 74.446,
+                    "score": 0.974,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09750215786019552,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 75.046,
+            "end": 82.332,
+            "text": " This is my family and every single day it is a delight to get up at 430 in the morning and be with them and I say that honestly.",
+            "words": [
+                {
+                    "word": "This",
+                    "start": 75.046,
+                    "end": 75.226,
+                    "score": 0.818,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "is",
+                    "start": 75.286,
+                    "end": 75.367,
+                    "score": 0.706,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "my",
+                    "start": 75.427,
+                    "end": 75.567,
+                    "score": 0.792,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "family",
+                    "start": 75.747,
+                    "end": 76.227,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 76.367,
+                    "end": 76.467,
+                    "score": 0.74,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "every",
+                    "start": 76.688,
+                    "end": 76.908,
+                    "score": 0.628,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "single",
+                    "start": 76.948,
+                    "end": 77.248,
+                    "score": 0.792,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "day",
+                    "start": 77.288,
+                    "end": 77.568,
+                    "score": 0.775,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it",
+                    "start": 77.808,
+                    "end": 77.868,
+                    "score": 0.992,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "is",
+                    "start": 78.029,
+                    "end": 78.149,
+                    "score": 0.688,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 78.269,
+                    "end": 78.309,
+                    "score": 0.975,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "delight",
+                    "start": 78.369,
+                    "end": 78.689,
+                    "score": 0.896,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "to",
+                    "start": 78.929,
+                    "end": 78.989,
+                    "score": 0.982,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "get",
+                    "start": 79.029,
+                    "end": 79.109,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "up",
+                    "start": 79.149,
+                    "end": 79.229,
+                    "score": 0.718,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 79.27,
+                    "end": 79.51,
+                    "score": 0.688,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "430"
+                },
+                {
+                    "word": "in",
+                    "start": 79.81,
+                    "end": 79.85,
+                    "score": 0.994,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 79.89,
+                    "end": 79.95,
+                    "score": 1.0,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "morning",
+                    "start": 79.99,
+                    "end": 80.25,
+                    "score": 0.876,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 80.33,
+                    "end": 80.43,
+                    "score": 0.847,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 80.47,
+                    "end": 80.591,
+                    "score": 0.961,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "with",
+                    "start": 80.651,
+                    "end": 80.811,
+                    "score": 0.751,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "them",
+                    "start": 80.851,
+                    "end": 80.971,
+                    "score": 0.802,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 81.071,
+                    "end": 81.171,
+                    "score": 0.676,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I",
+                    "start": 81.271,
+                    "end": 81.351,
+                    "score": 0.999,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "say",
+                    "start": 81.411,
+                    "end": 81.571,
+                    "score": 0.774,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "that",
+                    "start": 81.611,
+                    "end": 81.771,
+                    "score": 0.908,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "honestly.",
+                    "start": 81.872,
+                    "end": 82.332,
+                    "score": 0.825,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.08091580051442851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 83.313,
+            "end": 86.255,
+            "text": "So thank you for being here at 12 noon every day.",
+            "words": [
+                {
+                    "word": "So",
+                    "start": 83.313,
+                    "end": 83.533,
+                    "score": 0.9,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "thank",
+                    "start": 83.973,
+                    "end": 84.193,
+                    "score": 0.721,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 84.233,
+                    "end": 84.353,
+                    "score": 0.734,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "for",
+                    "start": 84.413,
+                    "end": 84.554,
+                    "score": 0.698,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "being",
+                    "start": 84.594,
+                    "end": 84.794,
+                    "score": 0.819,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "here",
+                    "start": 84.834,
+                    "end": 84.994,
+                    "score": 0.791,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 85.014,
+                    "end": 85.054,
+                    "score": 0.996,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "12"
+                },
+                {
+                    "word": "noon",
+                    "start": 85.414,
+                    "end": 85.694,
+                    "score": 0.782,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "every",
+                    "start": 85.835,
+                    "end": 85.995,
+                    "score": 0.956,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "day.",
+                    "start": 86.015,
+                    "end": 86.255,
+                    "score": 0.816,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.08091580051442851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 86.635,
+            "end": 89.077,
+            "text": "Still gonna be here for a few more weeks on the 23rd.",
+            "words": [
+                {
+                    "word": "Still",
+                    "start": 86.635,
+                    "end": 86.775,
+                    "score": 0.719,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "gonna",
+                    "start": 86.795,
+                    "end": 86.975,
+                    "score": 0.432,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 87.015,
+                    "end": 87.116,
+                    "score": 0.722,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "here",
+                    "start": 87.136,
+                    "end": 87.316,
+                    "score": 0.659,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "for",
+                    "start": 87.736,
+                    "end": 87.856,
+                    "score": 0.821,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 87.876,
+                    "end": 87.916,
+                    "score": 0.498,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "few",
+                    "start": 87.956,
+                    "end": 88.076,
+                    "score": 0.761,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "more",
+                    "start": 88.116,
+                    "end": 88.236,
+                    "score": 0.814,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "weeks",
+                    "start": 88.256,
+                    "end": 88.417,
+                    "score": 0.892,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "on",
+                    "start": 88.477,
+                    "end": 88.537,
+                    "score": 0.603,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 88.557,
+                    "end": 88.617,
+                    "score": 0.977,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "23rd.",
+                    "start": 88.997,
+                    "end": 89.077,
+                    "score": 0.809,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.08091580051442851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 89.097,
+            "end": 93.801,
+            "text": "It'll be our last program here, but I'll be seeing you over on HLN at 8 p.m.",
+            "words": [
+                {
+                    "word": "It'll",
+                    "start": 89.097,
+                    "end": 89.277,
+                    "score": 0.797,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 89.297,
+                    "end": 89.337,
+                    "score": 0.998,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "our",
+                    "start": 89.377,
+                    "end": 89.457,
+                    "score": 0.929,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "last",
+                    "start": 89.497,
+                    "end": 89.658,
+                    "score": 0.952,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "program",
+                    "start": 89.718,
+                    "end": 90.158,
+                    "score": 0.802,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "here,",
+                    "start": 90.238,
+                    "end": 90.498,
+                    "score": 0.633,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "but",
+                    "start": 90.938,
+                    "end": 91.039,
+                    "score": 0.835,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'll",
+                    "start": 91.059,
+                    "end": 91.219,
+                    "score": 0.794,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 91.239,
+                    "end": 91.319,
+                    "score": 0.836,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "seeing",
+                    "start": 91.359,
+                    "end": 91.579,
+                    "score": 0.761,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "you",
+                    "start": 91.599,
+                    "end": 91.719,
+                    "score": 0.868,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over",
+                    "start": 91.759,
+                    "end": 91.939,
+                    "score": 0.7,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "on",
+                    "start": 91.999,
+                    "end": 92.059,
+                    "score": 0.924,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "HLN",
+                    "start": 92.219,
+                    "end": 92.6,
+                    "score": 0.493,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 92.88,
+                    "end": 92.96,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "8"
+                },
+                {
+                    "word": "p.m.",
+                    "start": 93.34,
+                    "end": 93.801,
+                    "score": 0.774,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.08091580051442851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 94.261,
+            "end": 101.026,
+            "text": "Very exciting time for us all here at CNN and HLN and I will still be doing a lot of stuff on CNN as well.",
+            "words": [
+                {
+                    "word": "Very",
+                    "start": 94.261,
+                    "end": 94.481,
+                    "score": 0.829,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "exciting",
+                    "start": 94.521,
+                    "end": 94.882,
+                    "score": 0.961,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "time",
+                    "start": 94.922,
+                    "end": 95.142,
+                    "score": 0.851,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "for",
+                    "start": 95.162,
+                    "end": 95.282,
+                    "score": 0.783,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "us",
+                    "start": 95.342,
+                    "end": 95.422,
+                    "score": 0.693,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "all",
+                    "start": 95.542,
+                    "end": 95.682,
+                    "score": 0.806,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "here",
+                    "start": 95.742,
+                    "end": 95.922,
+                    "score": 0.752,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "at",
+                    "start": 95.982,
+                    "end": 96.042,
+                    "score": 0.768,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "CNN",
+                    "start": 96.082,
+                    "end": 96.463,
+                    "score": 0.608,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 96.683,
+                    "end": 96.883,
+                    "score": 0.367,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "HLN",
+                    "start": 97.183,
+                    "end": 97.504,
+                    "score": 0.516,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 97.644,
+                    "end": 97.744,
+                    "score": 0.839,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I",
+                    "start": 97.924,
+                    "end": 97.964,
+                    "score": 0.999,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "will",
+                    "start": 98.004,
+                    "end": 98.164,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "still",
+                    "start": 98.204,
+                    "end": 98.424,
+                    "score": 0.738,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 98.464,
+                    "end": 98.564,
+                    "score": 0.874,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "doing",
+                    "start": 98.604,
+                    "end": 98.825,
+                    "score": 0.854,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 98.865,
+                    "end": 98.905,
+                    "score": 0.487,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "lot",
+                    "start": 98.945,
+                    "end": 99.085,
+                    "score": 0.771,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 99.125,
+                    "end": 99.185,
+                    "score": 0.738,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "stuff",
+                    "start": 99.245,
+                    "end": 99.565,
+                    "score": 0.817,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "on",
+                    "start": 100.126,
+                    "end": 100.266,
+                    "score": 0.808,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "CNN",
+                    "start": 100.306,
+                    "end": 100.626,
+                    "score": 0.819,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "as",
+                    "start": 100.746,
+                    "end": 100.866,
+                    "score": 0.674,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "well.",
+                    "start": 100.886,
+                    "end": 101.026,
+                    "score": 0.988,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.08091580051442851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 101.046,
+            "end": 101.547,
+            "text": "I'll be bringing",
+            "words": [
+                {
+                    "word": "I'll",
+                    "start": 101.046,
+                    "end": 101.166,
+                    "score": 0.786,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 101.186,
+                    "end": 101.266,
+                    "score": 0.565,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "bringing",
+                    "start": 101.286,
+                    "end": 101.547,
+                    "score": 0.918,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.08091580051442851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 102.307,
+            "end": 112.197,
+            "text": " legal analysis, and I'll be representing and talking about the stories of the day, the justice-oriented issues of the day over here on CNN's programming.",
+            "words": [
+                {
+                    "word": "legal",
+                    "start": 102.307,
+                    "end": 102.568,
+                    "score": 0.839,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "analysis,",
+                    "start": 102.628,
+                    "end": 103.228,
+                    "score": 0.896,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 103.649,
+                    "end": 103.709,
+                    "score": 0.985,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'll",
+                    "start": 103.749,
+                    "end": 103.889,
+                    "score": 0.905,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 103.929,
+                    "end": 104.009,
+                    "score": 0.83,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "representing",
+                    "start": 105.17,
+                    "end": 105.891,
+                    "score": 0.936,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 106.692,
+                    "end": 106.772,
+                    "score": 0.833,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "talking",
+                    "start": 106.812,
+                    "end": 107.052,
+                    "score": 0.939,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "about",
+                    "start": 107.072,
+                    "end": 107.252,
+                    "score": 0.818,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 107.292,
+                    "end": 107.633,
+                    "score": 0.764,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "stories",
+                    "start": 107.673,
+                    "end": 107.953,
+                    "score": 0.795,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 107.993,
+                    "end": 108.033,
+                    "score": 0.99,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 108.053,
+                    "end": 108.133,
+                    "score": 0.806,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "day,",
+                    "start": 108.173,
+                    "end": 108.494,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 108.554,
+                    "end": 108.634,
+                    "score": 0.858,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "justice-oriented",
+                    "start": 108.694,
+                    "end": 109.715,
+                    "score": 0.881,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "issues",
+                    "start": 110.135,
+                    "end": 110.375,
+                    "score": 0.9,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 110.416,
+                    "end": 110.496,
+                    "score": 0.494,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "the",
+                    "start": 110.516,
+                    "end": 110.576,
+                    "score": 0.966,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "day",
+                    "start": 110.616,
+                    "end": 110.776,
+                    "score": 0.642,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "over",
+                    "start": 110.856,
+                    "end": 111.016,
+                    "score": 0.96,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "here",
+                    "start": 111.076,
+                    "end": 111.236,
+                    "score": 0.826,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "on",
+                    "start": 111.296,
+                    "end": 111.376,
+                    "score": 0.873,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "CNN's",
+                    "start": 111.417,
+                    "end": 111.837,
+                    "score": 0.476,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "programming.",
+                    "start": 111.857,
+                    "end": 112.197,
+                    "score": 0.514,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09002048267077094,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 112.217,
+            "end": 117.983,
+            "text": "So I'm not going very far, and I'll still be working with all of these extraordinary people on a pretty regular basis.",
+            "words": [
+                {
+                    "word": "So",
+                    "start": 112.217,
+                    "end": 112.277,
+                    "score": 0.668,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'm",
+                    "start": 112.317,
+                    "end": 112.398,
+                    "score": 0.971,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "not",
+                    "start": 112.438,
+                    "end": 112.558,
+                    "score": 0.831,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "going",
+                    "start": 112.598,
+                    "end": 112.758,
+                    "score": 0.92,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "very",
+                    "start": 112.818,
+                    "end": 113.038,
+                    "score": 0.91,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "far,",
+                    "start": 113.098,
+                    "end": 113.358,
+                    "score": 0.742,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "and",
+                    "start": 113.719,
+                    "end": 113.779,
+                    "score": 0.983,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "I'll",
+                    "start": 113.839,
+                    "end": 113.959,
+                    "score": 0.487,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "still",
+                    "start": 113.979,
+                    "end": 114.159,
+                    "score": 0.866,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "be",
+                    "start": 114.179,
+                    "end": 114.259,
+                    "score": 0.77,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "working",
+                    "start": 114.299,
+                    "end": 114.58,
+                    "score": 0.897,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "with",
+                    "start": 114.62,
+                    "end": 114.74,
+                    "score": 0.869,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "all",
+                    "start": 114.8,
+                    "end": 114.94,
+                    "score": 0.67,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "of",
+                    "start": 114.96,
+                    "end": 115.0,
+                    "score": 0.182,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "these",
+                    "start": 115.02,
+                    "end": 115.16,
+                    "score": 0.806,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "extraordinary",
+                    "start": 115.24,
+                    "end": 115.901,
+                    "score": 0.842,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "people",
+                    "start": 116.482,
+                    "end": 116.802,
+                    "score": 0.88,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "on",
+                    "start": 116.882,
+                    "end": 116.962,
+                    "score": 0.832,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "a",
+                    "start": 116.982,
+                    "end": 117.022,
+                    "score": 0.484,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "pretty",
+                    "start": 117.062,
+                    "end": 117.242,
+                    "score": 0.889,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "regular",
+                    "start": 117.282,
+                    "end": 117.623,
+                    "score": 0.826,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "basis.",
+                    "start": 117.663,
+                    "end": 117.983,
+                    "score": 0.895,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09002048267077094,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 118.324,
+            "end": 120.346,
+            "text": "For now, that's it for today.",
+            "words": [
+                {
+                    "word": "For",
+                    "start": 118.324,
+                    "end": 118.484,
+                    "score": 0.933,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "now,",
+                    "start": 118.544,
+                    "end": 118.804,
+                    "score": 0.907,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "that's",
+                    "start": 119.385,
+                    "end": 119.585,
+                    "score": 0.88,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "it",
+                    "start": 119.665,
+                    "end": 119.745,
+                    "score": 0.94,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "for",
+                    "start": 119.805,
+                    "end": 119.945,
+                    "score": 0.779,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "today.",
+                    "start": 120.025,
+                    "end": 120.346,
+                    "score": 0.83,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09002048267077094,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "start": 120.526,
+            "end": 121.226,
+            "text": "I've said enough.",
+            "words": [
+                {
+                    "word": "I've",
+                    "start": 120.526,
+                    "end": 120.686,
+                    "score": 0.745,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "said",
+                    "start": 120.786,
+                    "end": 120.966,
+                    "score": 0.972,
+                    "speaker": "SPEAKER_00"
+                },
+                {
+                    "word": "enough.",
+                    "start": 121.026,
+                    "end": 121.226,
+                    "score": 0.933,
+                    "speaker": "SPEAKER_00"
+                }
+            ],
+            "avg_logprob": -0.09002048267077094,
+            "speaker": "SPEAKER_00"
+        }
+    ],
+    "word_segments": [
+        {
+            "word": "There's",
+            "start": 0.031,
+            "end": 0.251,
+            "score": 0.777,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "this.",
+            "start": 0.291,
+            "end": 0.491,
+            "score": 0.863,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I",
+            "start": 1.072,
+            "end": 1.132,
+            "score": 0.855,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "have",
+            "start": 1.172,
+            "end": 1.312,
+            "score": 0.864,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 1.332,
+            "end": 1.372,
+            "score": 0.484,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "little",
+            "start": 1.412,
+            "end": 1.592,
+            "score": 0.919,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "news",
+            "start": 1.652,
+            "end": 1.832,
+            "score": 0.922,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "that",
+            "start": 1.872,
+            "end": 1.992,
+            "score": 0.897,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'd",
+            "start": 2.012,
+            "end": 2.112,
+            "score": 0.823,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "like",
+            "start": 2.132,
+            "end": 2.272,
+            "score": 0.807,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 2.312,
+            "end": 2.372,
+            "score": 0.757,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "give",
+            "start": 2.412,
+            "end": 2.572,
+            "score": 0.87,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 2.592,
+            "end": 2.733,
+            "score": 0.793,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "as",
+            "start": 2.833,
+            "end": 2.913,
+            "score": 0.885,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "well,",
+            "start": 2.973,
+            "end": 3.133,
+            "score": 0.909,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 3.173,
+            "end": 3.253,
+            "score": 0.757,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it",
+            "start": 3.273,
+            "end": 3.333,
+            "score": 0.71,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "has",
+            "start": 3.393,
+            "end": 3.533,
+            "score": 0.964,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 3.573,
+            "end": 3.633,
+            "score": 0.751,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "do",
+            "start": 3.653,
+            "end": 3.733,
+            "score": 0.99,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "with",
+            "start": 3.753,
+            "end": 3.853,
+            "score": 0.858,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "this",
+            "start": 3.893,
+            "end": 4.033,
+            "score": 0.768,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "program.",
+            "start": 4.153,
+            "end": 4.614,
+            "score": 0.856,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I",
+            "start": 5.074,
+            "end": 5.134,
+            "score": 0.712,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "have",
+            "start": 5.154,
+            "end": 5.274,
+            "score": 0.871,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "been",
+            "start": 5.314,
+            "end": 5.434,
+            "score": 1.0,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "absolutely",
+            "start": 5.734,
+            "end": 6.335,
+            "score": 0.765,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "delighted",
+            "start": 6.395,
+            "end": 6.875,
+            "score": 0.811,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "for",
+            "start": 6.935,
+            "end": 7.015,
+            "score": 0.853,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 7.055,
+            "end": 7.135,
+            "score": 0.831,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "last",
+            "start": 7.175,
+            "end": 7.395,
+            "score": 0.858,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "five",
+            "start": 7.515,
+            "end": 7.795,
+            "score": 0.839,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "years",
+            "start": 7.835,
+            "end": 8.075,
+            "score": 0.749,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 8.115,
+            "end": 8.196,
+            "score": 0.876,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 8.236,
+            "end": 8.336,
+            "score": 0.832,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "working",
+            "start": 8.376,
+            "end": 8.656,
+            "score": 0.893,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "with",
+            "start": 8.696,
+            "end": 8.836,
+            "score": 0.883,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "some",
+            "start": 9.316,
+            "end": 9.496,
+            "score": 0.749,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 9.536,
+            "end": 9.596,
+            "score": 0.828,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 9.636,
+            "end": 9.756,
+            "score": 0.823,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "most",
+            "start": 9.816,
+            "end": 10.017,
+            "score": 0.737,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "talented",
+            "start": 10.377,
+            "end": 10.897,
+            "score": 0.807,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "people",
+            "start": 10.937,
+            "end": 11.257,
+            "score": 0.696,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "in",
+            "start": 11.417,
+            "end": 11.557,
+            "score": 0.805,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "television",
+            "start": 12.018,
+            "end": 12.518,
+            "score": 0.828,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "news,",
+            "start": 12.578,
+            "end": 12.758,
+            "score": 0.882,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "just",
+            "start": 12.818,
+            "end": 12.958,
+            "score": 0.888,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "really",
+            "start": 13.118,
+            "end": 13.398,
+            "score": 0.816,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "stellar,",
+            "start": 13.619,
+            "end": 14.079,
+            "score": 0.886,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "stellar",
+            "start": 14.199,
+            "end": 14.579,
+            "score": 0.889,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "producers,",
+            "start": 14.619,
+            "end": 15.139,
+            "score": 0.897,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "writers,",
+            "start": 15.76,
+            "end": 16.14,
+            "score": 0.825,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "researchers,",
+            "start": 16.22,
+            "end": 16.76,
+            "score": 0.829,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "reporters,",
+            "start": 17.321,
+            "end": 17.841,
+            "score": 0.853,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "just",
+            "start": 17.901,
+            "end": 18.041,
+            "score": 0.914,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "remarkable",
+            "start": 18.141,
+            "end": 18.801,
+            "score": 0.844,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "people",
+            "start": 18.861,
+            "end": 19.082,
+            "score": 0.825,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "here",
+            "start": 19.142,
+            "end": 19.302,
+            "score": 0.814,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 19.362,
+            "end": 19.422,
+            "score": 0.774,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "CNN.",
+            "start": 19.502,
+            "end": 20.002,
+            "score": 0.733,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "And",
+            "start": 21.003,
+            "end": 21.103,
+            "score": 0.853,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "so",
+            "start": 21.183,
+            "end": 21.343,
+            "score": 0.876,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it",
+            "start": 21.463,
+            "end": 21.543,
+            "score": 0.85,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "is",
+            "start": 21.623,
+            "end": 21.703,
+            "score": 0.818,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "really",
+            "start": 21.883,
+            "end": 22.183,
+            "score": 0.744,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "tough",
+            "start": 22.263,
+            "end": 22.964,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 23.004,
+            "end": 23.124,
+            "score": 0.841,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "tell",
+            "start": 23.184,
+            "end": 23.384,
+            "score": 0.825,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 23.404,
+            "end": 23.484,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "that",
+            "start": 23.524,
+            "end": 23.604,
+            "score": 0.958,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'm",
+            "start": 23.624,
+            "end": 23.744,
+            "score": 0.598,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "going",
+            "start": 23.764,
+            "end": 23.904,
+            "score": 0.854,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 23.944,
+            "end": 23.984,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 24.024,
+            "end": 24.144,
+            "score": 0.79,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "leaving.",
+            "start": 24.585,
+            "end": 24.985,
+            "score": 0.831,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Kind",
+            "start": 25.916,
+            "end": 26.216,
+            "score": 0.921,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of.",
+            "start": 26.276,
+            "end": 26.356,
+            "score": 0.94,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "It's",
+            "start": 26.576,
+            "end": 26.676,
+            "score": 0.95,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "sort",
+            "start": 26.796,
+            "end": 26.956,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 26.996,
+            "end": 27.036,
+            "score": 0.772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "weird,",
+            "start": 27.056,
+            "end": 27.296,
+            "score": 0.791,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "but",
+            "start": 27.356,
+            "end": 27.496,
+            "score": 0.843,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'm",
+            "start": 27.536,
+            "end": 27.636,
+            "score": 0.691,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "going",
+            "start": 27.656,
+            "end": 27.776,
+            "score": 0.841,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 27.796,
+            "end": 27.836,
+            "score": 0.974,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "leave",
+            "start": 27.896,
+            "end": 28.076,
+            "score": 0.839,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "this",
+            "start": 28.216,
+            "end": 28.417,
+            "score": 0.916,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "time",
+            "start": 28.517,
+            "end": 28.797,
+            "score": 0.823,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "slot",
+            "start": 28.817,
+            "end": 29.057,
+            "score": 0.827,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 29.077,
+            "end": 29.117,
+            "score": 0.992,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "12"
+        },
+        {
+            "word": "noon,",
+            "start": 29.517,
+            "end": 29.777,
+            "score": 0.851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 30.157,
+            "end": 30.237,
+            "score": 0.883,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'm",
+            "start": 30.277,
+            "end": 30.357,
+            "score": 0.83,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "going",
+            "start": 30.377,
+            "end": 30.477,
+            "score": 0.794,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 30.497,
+            "end": 30.537,
+            "score": 0.964,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "make",
+            "start": 30.577,
+            "end": 30.717,
+            "score": 0.875,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 30.757,
+            "end": 30.857,
+            "score": 0.827,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "jump",
+            "start": 30.877,
+            "end": 31.097,
+            "score": 0.968,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 31.157,
+            "end": 31.237,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "follow",
+            "start": 31.277,
+            "end": 31.577,
+            "score": 0.784,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "my",
+            "start": 31.617,
+            "end": 31.757,
+            "score": 0.726,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "friends",
+            "start": 31.837,
+            "end": 32.177,
+            "score": 0.787,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over",
+            "start": 32.337,
+            "end": 32.557,
+            "score": 0.858,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 32.717,
+            "end": 32.797,
+            "score": 0.784,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "HLN.",
+            "start": 33.078,
+            "end": 33.658,
+            "score": 0.688,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "You've",
+            "start": 33.778,
+            "end": 33.978,
+            "score": 0.93,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "already",
+            "start": 34.018,
+            "end": 34.258,
+            "score": 0.822,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "heard",
+            "start": 34.318,
+            "end": 34.518,
+            "score": 0.657,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "that",
+            "start": 34.558,
+            "end": 34.678,
+            "score": 0.829,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Michaela",
+            "start": 34.738,
+            "end": 35.178,
+            "score": 0.722,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Pereira's",
+            "start": 35.218,
+            "end": 35.778,
+            "score": 0.672,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "jumped",
+            "start": 35.818,
+            "end": 36.058,
+            "score": 0.926,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over",
+            "start": 36.118,
+            "end": 36.278,
+            "score": 0.797,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "there,",
+            "start": 36.338,
+            "end": 36.498,
+            "score": 0.721,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Erica",
+            "start": 36.578,
+            "end": 36.838,
+            "score": 0.476,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Hill's",
+            "start": 36.918,
+            "end": 37.258,
+            "score": 0.793,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over",
+            "start": 37.338,
+            "end": 37.458,
+            "score": 0.756,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "there,",
+            "start": 37.498,
+            "end": 37.678,
+            "score": 0.606,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Robin",
+            "start": 37.718,
+            "end": 38.039,
+            "score": 0.706,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Mead.",
+            "start": 38.119,
+            "end": 38.399,
+            "score": 0.89,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "So",
+            "start": 38.979,
+            "end": 39.059,
+            "score": 0.738,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'm",
+            "start": 39.079,
+            "end": 39.139,
+            "score": 0.659,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "going",
+            "start": 39.159,
+            "end": 39.259,
+            "score": 0.466,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 39.279,
+            "end": 39.319,
+            "score": 0.005,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "jump",
+            "start": 39.339,
+            "end": 39.539,
+            "score": 0.769,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over",
+            "start": 39.619,
+            "end": 39.799,
+            "score": 0.834,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 39.919,
+            "end": 40.059,
+            "score": 0.696,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "primetime",
+            "start": 40.099,
+            "end": 40.619,
+            "score": 0.889,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "on",
+            "start": 40.839,
+            "end": 40.919,
+            "score": 0.67,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "HLN,",
+            "start": 41.119,
+            "end": 41.519,
+            "score": 0.725,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "8"
+        },
+        {
+            "word": "p.m.",
+            "start": 42.019,
+            "end": 42.419,
+            "score": 0.756,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "in",
+            "start": 42.619,
+            "end": 42.719,
+            "score": 0.834,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 42.76,
+            "end": 42.84,
+            "score": 0.845,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "fall.",
+            "start": 42.92,
+            "end": 43.24,
+            "score": 0.854,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Super",
+            "start": 43.76,
+            "end": 44.06,
+            "score": 0.697,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "excited",
+            "start": 44.1,
+            "end": 44.46,
+            "score": 0.858,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 44.48,
+            "end": 44.52,
+            "score": 0.849,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "do",
+            "start": 44.58,
+            "end": 44.7,
+            "score": 0.854,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it.",
+            "start": 44.74,
+            "end": 44.78,
+            "score": 0.968,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "We're",
+            "start": 44.8,
+            "end": 44.9,
+            "score": 0.693,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "going",
+            "start": 44.92,
+            "end": 45.02,
+            "score": 0.636,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 45.04,
+            "end": 45.08,
+            "score": 0.987,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "bring,",
+            "start": 45.1,
+            "end": 45.32,
+            "score": 0.538,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 45.64,
+            "end": 45.74,
+            "score": 0.887,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "know,",
+            "start": 45.76,
+            "end": 45.86,
+            "score": 0.976,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 45.92,
+            "end": 45.98,
+            "score": 0.802,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "really",
+            "start": 46.02,
+            "end": 46.24,
+            "score": 0.834,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "unique",
+            "start": 46.34,
+            "end": 46.58,
+            "score": 0.86,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "brand",
+            "start": 46.6,
+            "end": 46.8,
+            "score": 0.931,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 46.84,
+            "end": 46.9,
+            "score": 0.748,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "social",
+            "start": 46.96,
+            "end": 47.28,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 47.3,
+            "end": 47.36,
+            "score": 0.789,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "legal",
+            "start": 47.4,
+            "end": 47.701,
+            "score": 0.896,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "issues-oriented",
+            "start": 47.841,
+            "end": 48.881,
+            "score": 0.801,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "programming.",
+            "start": 48.921,
+            "end": 49.441,
+            "score": 0.895,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 50.181,
+            "end": 50.261,
+            "score": 0.987,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "that",
+            "start": 50.301,
+            "end": 50.421,
+            "score": 0.887,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "8"
+        },
+        {
+            "word": "p.m.",
+            "start": 50.681,
+            "end": 51.041,
+            "score": 0.736,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "spot.",
+            "start": 51.101,
+            "end": 51.481,
+            "score": 0.838,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Lots",
+            "start": 52.421,
+            "end": 52.702,
+            "score": 0.825,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "more",
+            "start": 52.782,
+            "end": 52.942,
+            "score": 0.755,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "news",
+            "start": 53.002,
+            "end": 53.182,
+            "score": 0.936,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 53.242,
+            "end": 53.302,
+            "score": 0.948,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "details",
+            "start": 53.342,
+            "end": 53.742,
+            "score": 0.831,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "about",
+            "start": 53.802,
+            "end": 54.022,
+            "score": 0.81,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it",
+            "start": 54.042,
+            "end": 54.102,
+            "score": 0.739,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "will",
+            "start": 54.142,
+            "end": 54.322,
+            "score": 0.74,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "follow,",
+            "start": 54.402,
+            "end": 54.782,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "but",
+            "start": 54.822,
+            "end": 54.922,
+            "score": 0.875,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I",
+            "start": 54.942,
+            "end": 55.022,
+            "score": 0.749,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "just",
+            "start": 55.042,
+            "end": 55.182,
+            "score": 0.797,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "wanted",
+            "start": 55.222,
+            "end": 55.422,
+            "score": 0.362,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 55.442,
+            "end": 55.482,
+            "score": 0.862,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "let",
+            "start": 55.522,
+            "end": 55.622,
+            "score": 0.92,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 55.642,
+            "end": 55.722,
+            "score": 0.918,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "know",
+            "start": 55.742,
+            "end": 55.842,
+            "score": 0.957,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "what",
+            "start": 55.862,
+            "end": 55.962,
+            "score": 0.9,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 55.982,
+            "end": 56.022,
+            "score": 0.498,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "privilege",
+            "start": 56.082,
+            "end": 56.422,
+            "score": 0.901,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it's",
+            "start": 56.462,
+            "end": 56.602,
+            "score": 0.737,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "been",
+            "start": 56.642,
+            "end": 56.922,
+            "score": 0.783,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 57.403,
+            "end": 57.463,
+            "score": 0.995,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "12"
+        },
+        {
+            "word": "noon",
+            "start": 57.943,
+            "end": 58.263,
+            "score": 0.708,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 58.563,
+            "end": 58.603,
+            "score": 0.992,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 58.643,
+            "end": 58.763,
+            "score": 0.828,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "with",
+            "start": 58.803,
+            "end": 58.923,
+            "score": 0.907,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 58.943,
+            "end": 59.063,
+            "score": 0.903,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "every",
+            "start": 59.123,
+            "end": 59.303,
+            "score": 0.942,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "day.",
+            "start": 59.343,
+            "end": 59.503,
+            "score": 0.886,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "And",
+            "start": 59.903,
+            "end": 60.003,
+            "score": 0.704,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "if",
+            "start": 60.043,
+            "end": 60.103,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 60.143,
+            "end": 60.243,
+            "score": 0.985,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "will",
+            "start": 60.263,
+            "end": 60.403,
+            "score": 0.958,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "just",
+            "start": 60.443,
+            "end": 60.583,
+            "score": 0.892,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "indulge",
+            "start": 60.663,
+            "end": 60.983,
+            "score": 0.952,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "me",
+            "start": 61.023,
+            "end": 61.103,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "for",
+            "start": 61.163,
+            "end": 61.303,
+            "score": 0.852,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 61.363,
+            "end": 61.383,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "moment,",
+            "start": 61.443,
+            "end": 61.723,
+            "score": 0.807,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 61.763,
+            "end": 61.903,
+            "score": 0.916,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "see",
+            "start": 61.923,
+            "end": 62.103,
+            "score": 0.887,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "me",
+            "start": 62.163,
+            "end": 62.323,
+            "score": 0.696,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "all",
+            "start": 62.364,
+            "end": 62.504,
+            "score": 0.793,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 62.524,
+            "end": 62.604,
+            "score": 0.947,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "time,",
+            "start": 62.644,
+            "end": 62.864,
+            "score": 0.808,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "but",
+            "start": 62.884,
+            "end": 62.984,
+            "score": 0.868,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 63.004,
+            "end": 63.124,
+            "score": 0.74,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "don't",
+            "start": 63.164,
+            "end": 63.344,
+            "score": 0.788,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "see",
+            "start": 63.404,
+            "end": 63.544,
+            "score": 0.989,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Christina",
+            "start": 63.584,
+            "end": 64.164,
+            "score": 0.897,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "or",
+            "start": 64.564,
+            "end": 64.664,
+            "score": 0.746,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Sonya",
+            "start": 64.804,
+            "end": 65.244,
+            "score": 0.902,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "or",
+            "start": 65.564,
+            "end": 65.664,
+            "score": 0.644,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Lindsay",
+            "start": 65.824,
+            "end": 66.324,
+            "score": 0.872,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "or",
+            "start": 66.624,
+            "end": 66.724,
+            "score": 0.772,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Robin",
+            "start": 66.844,
+            "end": 67.285,
+            "score": 0.939,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "or",
+            "start": 67.585,
+            "end": 67.685,
+            "score": 0.724,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Chris",
+            "start": 67.805,
+            "end": 68.185,
+            "score": 0.653,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "or",
+            "start": 68.525,
+            "end": 68.625,
+            "score": 0.716,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Scotty",
+            "start": 68.745,
+            "end": 69.265,
+            "score": 0.926,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "or",
+            "start": 69.525,
+            "end": 69.625,
+            "score": 0.78,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Gus",
+            "start": 69.785,
+            "end": 70.185,
+            "score": 0.835,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 70.505,
+            "end": 70.605,
+            "score": 0.705,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Alex",
+            "start": 70.865,
+            "end": 71.185,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 71.285,
+            "end": 71.365,
+            "score": 0.838,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Ariel",
+            "start": 71.525,
+            "end": 71.925,
+            "score": 0.804,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 72.185,
+            "end": 72.286,
+            "score": 0.729,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Lainey",
+            "start": 72.366,
+            "end": 72.746,
+            "score": 0.837,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 72.866,
+            "end": 72.946,
+            "score": 0.835,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Tanju",
+            "start": 73.046,
+            "end": 73.646,
+            "score": 0.806,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 73.826,
+            "end": 73.926,
+            "score": 0.769,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Dave.",
+            "start": 74.066,
+            "end": 74.446,
+            "score": 0.974,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "This",
+            "start": 75.046,
+            "end": 75.226,
+            "score": 0.818,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "is",
+            "start": 75.286,
+            "end": 75.367,
+            "score": 0.706,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "my",
+            "start": 75.427,
+            "end": 75.567,
+            "score": 0.792,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "family",
+            "start": 75.747,
+            "end": 76.227,
+            "score": 0.832,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 76.367,
+            "end": 76.467,
+            "score": 0.74,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "every",
+            "start": 76.688,
+            "end": 76.908,
+            "score": 0.628,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "single",
+            "start": 76.948,
+            "end": 77.248,
+            "score": 0.792,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "day",
+            "start": 77.288,
+            "end": 77.568,
+            "score": 0.775,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it",
+            "start": 77.808,
+            "end": 77.868,
+            "score": 0.992,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "is",
+            "start": 78.029,
+            "end": 78.149,
+            "score": 0.688,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 78.269,
+            "end": 78.309,
+            "score": 0.975,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "delight",
+            "start": 78.369,
+            "end": 78.689,
+            "score": 0.896,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "to",
+            "start": 78.929,
+            "end": 78.989,
+            "score": 0.982,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "get",
+            "start": 79.029,
+            "end": 79.109,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "up",
+            "start": 79.149,
+            "end": 79.229,
+            "score": 0.718,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 79.27,
+            "end": 79.51,
+            "score": 0.688,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "430"
+        },
+        {
+            "word": "in",
+            "start": 79.81,
+            "end": 79.85,
+            "score": 0.994,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 79.89,
+            "end": 79.95,
+            "score": 1.0,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "morning",
+            "start": 79.99,
+            "end": 80.25,
+            "score": 0.876,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 80.33,
+            "end": 80.43,
+            "score": 0.847,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 80.47,
+            "end": 80.591,
+            "score": 0.961,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "with",
+            "start": 80.651,
+            "end": 80.811,
+            "score": 0.751,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "them",
+            "start": 80.851,
+            "end": 80.971,
+            "score": 0.802,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 81.071,
+            "end": 81.171,
+            "score": 0.676,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I",
+            "start": 81.271,
+            "end": 81.351,
+            "score": 0.999,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "say",
+            "start": 81.411,
+            "end": 81.571,
+            "score": 0.774,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "that",
+            "start": 81.611,
+            "end": 81.771,
+            "score": 0.908,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "honestly.",
+            "start": 81.872,
+            "end": 82.332,
+            "score": 0.825,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "So",
+            "start": 83.313,
+            "end": 83.533,
+            "score": 0.9,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "thank",
+            "start": 83.973,
+            "end": 84.193,
+            "score": 0.721,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 84.233,
+            "end": 84.353,
+            "score": 0.734,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "for",
+            "start": 84.413,
+            "end": 84.554,
+            "score": 0.698,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "being",
+            "start": 84.594,
+            "end": 84.794,
+            "score": 0.819,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "here",
+            "start": 84.834,
+            "end": 84.994,
+            "score": 0.791,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 85.014,
+            "end": 85.054,
+            "score": 0.996,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "12"
+        },
+        {
+            "word": "noon",
+            "start": 85.414,
+            "end": 85.694,
+            "score": 0.782,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "every",
+            "start": 85.835,
+            "end": 85.995,
+            "score": 0.956,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "day.",
+            "start": 86.015,
+            "end": 86.255,
+            "score": 0.816,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Still",
+            "start": 86.635,
+            "end": 86.775,
+            "score": 0.719,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "gonna",
+            "start": 86.795,
+            "end": 86.975,
+            "score": 0.432,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 87.015,
+            "end": 87.116,
+            "score": 0.722,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "here",
+            "start": 87.136,
+            "end": 87.316,
+            "score": 0.659,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "for",
+            "start": 87.736,
+            "end": 87.856,
+            "score": 0.821,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 87.876,
+            "end": 87.916,
+            "score": 0.498,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "few",
+            "start": 87.956,
+            "end": 88.076,
+            "score": 0.761,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "more",
+            "start": 88.116,
+            "end": 88.236,
+            "score": 0.814,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "weeks",
+            "start": 88.256,
+            "end": 88.417,
+            "score": 0.892,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "on",
+            "start": 88.477,
+            "end": 88.537,
+            "score": 0.603,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 88.557,
+            "end": 88.617,
+            "score": 0.977,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "23rd.",
+            "start": 88.997,
+            "end": 89.077,
+            "score": 0.809,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "It'll",
+            "start": 89.097,
+            "end": 89.277,
+            "score": 0.797,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 89.297,
+            "end": 89.337,
+            "score": 0.998,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "our",
+            "start": 89.377,
+            "end": 89.457,
+            "score": 0.929,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "last",
+            "start": 89.497,
+            "end": 89.658,
+            "score": 0.952,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "program",
+            "start": 89.718,
+            "end": 90.158,
+            "score": 0.802,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "here,",
+            "start": 90.238,
+            "end": 90.498,
+            "score": 0.633,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "but",
+            "start": 90.938,
+            "end": 91.039,
+            "score": 0.835,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'll",
+            "start": 91.059,
+            "end": 91.219,
+            "score": 0.794,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 91.239,
+            "end": 91.319,
+            "score": 0.836,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "seeing",
+            "start": 91.359,
+            "end": 91.579,
+            "score": 0.761,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "you",
+            "start": 91.599,
+            "end": 91.719,
+            "score": 0.868,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over",
+            "start": 91.759,
+            "end": 91.939,
+            "score": 0.7,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "on",
+            "start": 91.999,
+            "end": 92.059,
+            "score": 0.924,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "HLN",
+            "start": 92.219,
+            "end": 92.6,
+            "score": 0.493,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 92.88,
+            "end": 92.96,
+            "score": 0.832,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "8"
+        },
+        {
+            "word": "p.m.",
+            "start": 93.34,
+            "end": 93.801,
+            "score": 0.774,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "Very",
+            "start": 94.261,
+            "end": 94.481,
+            "score": 0.829,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "exciting",
+            "start": 94.521,
+            "end": 94.882,
+            "score": 0.961,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "time",
+            "start": 94.922,
+            "end": 95.142,
+            "score": 0.851,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "for",
+            "start": 95.162,
+            "end": 95.282,
+            "score": 0.783,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "us",
+            "start": 95.342,
+            "end": 95.422,
+            "score": 0.693,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "all",
+            "start": 95.542,
+            "end": 95.682,
+            "score": 0.806,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "here",
+            "start": 95.742,
+            "end": 95.922,
+            "score": 0.752,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "at",
+            "start": 95.982,
+            "end": 96.042,
+            "score": 0.768,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "CNN",
+            "start": 96.082,
+            "end": 96.463,
+            "score": 0.608,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 96.683,
+            "end": 96.883,
+            "score": 0.367,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "HLN",
+            "start": 97.183,
+            "end": 97.504,
+            "score": 0.516,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 97.644,
+            "end": 97.744,
+            "score": 0.839,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I",
+            "start": 97.924,
+            "end": 97.964,
+            "score": 0.999,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "will",
+            "start": 98.004,
+            "end": 98.164,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "still",
+            "start": 98.204,
+            "end": 98.424,
+            "score": 0.738,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 98.464,
+            "end": 98.564,
+            "score": 0.874,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "doing",
+            "start": 98.604,
+            "end": 98.825,
+            "score": 0.854,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 98.865,
+            "end": 98.905,
+            "score": 0.487,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "lot",
+            "start": 98.945,
+            "end": 99.085,
+            "score": 0.771,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 99.125,
+            "end": 99.185,
+            "score": 0.738,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "stuff",
+            "start": 99.245,
+            "end": 99.565,
+            "score": 0.817,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "on",
+            "start": 100.126,
+            "end": 100.266,
+            "score": 0.808,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "CNN",
+            "start": 100.306,
+            "end": 100.626,
+            "score": 0.819,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "as",
+            "start": 100.746,
+            "end": 100.866,
+            "score": 0.674,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "well.",
+            "start": 100.886,
+            "end": 101.026,
+            "score": 0.988,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'll",
+            "start": 101.046,
+            "end": 101.166,
+            "score": 0.786,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 101.186,
+            "end": 101.266,
+            "score": 0.565,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "bringing",
+            "start": 101.286,
+            "end": 101.547,
+            "score": 0.918,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "legal",
+            "start": 102.307,
+            "end": 102.568,
+            "score": 0.839,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "analysis,",
+            "start": 102.628,
+            "end": 103.228,
+            "score": 0.896,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 103.649,
+            "end": 103.709,
+            "score": 0.985,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'll",
+            "start": 103.749,
+            "end": 103.889,
+            "score": 0.905,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 103.929,
+            "end": 104.009,
+            "score": 0.83,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "representing",
+            "start": 105.17,
+            "end": 105.891,
+            "score": 0.936,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 106.692,
+            "end": 106.772,
+            "score": 0.833,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "talking",
+            "start": 106.812,
+            "end": 107.052,
+            "score": 0.939,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "about",
+            "start": 107.072,
+            "end": 107.252,
+            "score": 0.818,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 107.292,
+            "end": 107.633,
+            "score": 0.764,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "stories",
+            "start": 107.673,
+            "end": 107.953,
+            "score": 0.795,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 107.993,
+            "end": 108.033,
+            "score": 0.99,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 108.053,
+            "end": 108.133,
+            "score": 0.806,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "day,",
+            "start": 108.173,
+            "end": 108.494,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 108.554,
+            "end": 108.634,
+            "score": 0.858,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "justice-oriented",
+            "start": 108.694,
+            "end": 109.715,
+            "score": 0.881,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "issues",
+            "start": 110.135,
+            "end": 110.375,
+            "score": 0.9,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 110.416,
+            "end": 110.496,
+            "score": 0.494,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "the",
+            "start": 110.516,
+            "end": 110.576,
+            "score": 0.966,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "day",
+            "start": 110.616,
+            "end": 110.776,
+            "score": 0.642,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "over",
+            "start": 110.856,
+            "end": 111.016,
+            "score": 0.96,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "here",
+            "start": 111.076,
+            "end": 111.236,
+            "score": 0.826,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "on",
+            "start": 111.296,
+            "end": 111.376,
+            "score": 0.873,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "CNN's",
+            "start": 111.417,
+            "end": 111.837,
+            "score": 0.476,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "programming.",
+            "start": 111.857,
+            "end": 112.197,
+            "score": 0.514,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "So",
+            "start": 112.217,
+            "end": 112.277,
+            "score": 0.668,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'm",
+            "start": 112.317,
+            "end": 112.398,
+            "score": 0.971,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "not",
+            "start": 112.438,
+            "end": 112.558,
+            "score": 0.831,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "going",
+            "start": 112.598,
+            "end": 112.758,
+            "score": 0.92,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "very",
+            "start": 112.818,
+            "end": 113.038,
+            "score": 0.91,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "far,",
+            "start": 113.098,
+            "end": 113.358,
+            "score": 0.742,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "and",
+            "start": 113.719,
+            "end": 113.779,
+            "score": 0.983,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I'll",
+            "start": 113.839,
+            "end": 113.959,
+            "score": 0.487,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "still",
+            "start": 113.979,
+            "end": 114.159,
+            "score": 0.866,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "be",
+            "start": 114.179,
+            "end": 114.259,
+            "score": 0.77,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "working",
+            "start": 114.299,
+            "end": 114.58,
+            "score": 0.897,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "with",
+            "start": 114.62,
+            "end": 114.74,
+            "score": 0.869,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "all",
+            "start": 114.8,
+            "end": 114.94,
+            "score": 0.67,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "of",
+            "start": 114.96,
+            "end": 115.0,
+            "score": 0.182,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "these",
+            "start": 115.02,
+            "end": 115.16,
+            "score": 0.806,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "extraordinary",
+            "start": 115.24,
+            "end": 115.901,
+            "score": 0.842,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "people",
+            "start": 116.482,
+            "end": 116.802,
+            "score": 0.88,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "on",
+            "start": 116.882,
+            "end": 116.962,
+            "score": 0.832,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "a",
+            "start": 116.982,
+            "end": 117.022,
+            "score": 0.484,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "pretty",
+            "start": 117.062,
+            "end": 117.242,
+            "score": 0.889,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "regular",
+            "start": 117.282,
+            "end": 117.623,
+            "score": 0.826,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "basis.",
+            "start": 117.663,
+            "end": 117.983,
+            "score": 0.895,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "For",
+            "start": 118.324,
+            "end": 118.484,
+            "score": 0.933,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "now,",
+            "start": 118.544,
+            "end": 118.804,
+            "score": 0.907,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "that's",
+            "start": 119.385,
+            "end": 119.585,
+            "score": 0.88,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "it",
+            "start": 119.665,
+            "end": 119.745,
+            "score": 0.94,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "for",
+            "start": 119.805,
+            "end": 119.945,
+            "score": 0.779,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "today.",
+            "start": 120.025,
+            "end": 120.346,
+            "score": 0.83,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "I've",
+            "start": 120.526,
+            "end": 120.686,
+            "score": 0.745,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "said",
+            "start": 120.786,
+            "end": 120.966,
+            "score": 0.972,
+            "speaker": "SPEAKER_00"
+        },
+        {
+            "word": "enough.",
+            "start": 121.026,
+            "end": 121.226,
+            "score": 0.933,
+            "speaker": "SPEAKER_00"
+        }
+    ]
+}
